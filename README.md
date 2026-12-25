@@ -1,0 +1,169 @@
+# Red Faction Guerrilla Re-MARS-tered: local splitscreen co-op
+
+Play the campaign world of Mars with a friend on the same PC: two Masons, two cameras, two HUDs, and everything you can smash.
+
+**2 players • 2 controllers • 1 couch**
+
+**[Download the latest version](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/releases)** • [Changelog](CHANGELOG.md)
+
+## New in v0.11-beta
+
+- **Dual streaming**: the world loads around each Mason, go as far apart as you like (option, off by default).
+- **Flyers**: fly the EDF flyer and the bomber.
+- **30 salvage challenges**, three at a time for each player.
+- **Riot shield** for any character.
+- A **marker** shows where your friend is.
+- Characters use **their own voices and gestures**.
+- Many fixes: vehicles, weapons and people no longer vanish near a Mason, enemies no longer jump onto you, and several crashes are gone.
+
+*Full list: [CHANGELOG.md](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/blob/main/CHANGELOG.md).*
+
+## Features
+
+### Second player
+
+- A real second player (**Mason #2**), not an AI puppet: walks, sprints, jumps, crouches, aims with his own camera, shoots, melees, uses the sledgehammer.
+- Join from controller 2: press **Ⓐ**, pick a faction, then a character. Leave and rejoin at any time.
+- **100+ playable characters**: Alec Mason, campaign heroes and villains, EDF, Marauders, civilians, multiplayer and DLC characters, with their outfit variants. Change character live.
+- Health by character, **revive** a downed ally, team wipe only when both fall.
+- Each player keeps his own weapons, backpacks and sledgehammer.
+
+### Game modes
+
+- **Mars Survivor**: 30 waves of your enemies in an arena you choose, 3 lives each, both Masons on the same side. Start with a pistol and a hammer and buy random weapons every 5 waves, or keep your own gear.
+- **Races**: put a marker on the map, park side by side and start from the co-op menu. Countdown, live position and gap in each half, knock-out if you get too far ahead. Guns and ramming allowed, or switched off.
+- **Kill bonuses**: Road kill, Death from above, Flying kill, Debris kill, Rescue kill, Synchronized kill... each one pays salvage.
+- Multiplayer announcer and music, both optional.
+
+### Salvage and progression
+
+- Each player has **his own salvage** to buy characters, weapons, backpacks and ultimates. It is saved between sessions.
+- **4 equipment sets** per player and per faction: weapons, backpack and ultimates in one press.
+- **30 challenges**, three at a time per player, that pay salvage in every mode.
+- Host option: unlock everything for the session.
+
+### Splitscreen
+
+- One window, side by side on wide screens or top / bottom on 16:9, or a second window for Mason #2.
+- **A modern HUD per player**: segmented health, ammo, **Ⓧ** **Ⓨ** **Ⓑ** **Ⓐ** weapon slots with icons, reticle per weapon family (red on enemies), alert level, faction badge, pickup messages, low health effect, "Killed by" screen with kill cam.
+- **Dual streaming** (option): the world loads around each Mason, with no distance limit between the two players.
+- A marker with the name and distance of the other Mason, for allies.
+- Per-player scopes (sniper, rail driver x-ray), field of view slider per player.
+- **Dynamic camera**: smooth follow, crouch, sprint and driving views that widen with speed, camera shakes on landings and hits, shoulder swap.
+- **Controller 2 rumble**: shots, explosions, melee hits, crashes.
+- Mason #2's sounds (guns, vehicle guns, engines, explosions) are heard even when he is far from player 1.
+
+### Vehicles
+
+- Mason #2 drives cars, trucks, tanks and walkers, uses turrets, rides as passenger, hijacks vehicles.
+- **Fly** the EDF flyer and the bomber (both players).
+- **Vehicle spawner** in the co-op menu: every vehicle of the game by faction and type, for either player.
+- **Repair** the players' vehicles from the menu.
+
+### Weapons menu
+
+- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, sledgehammer choice.
+- Host option: **ban weapons** for both players.
+
+### Ultimates
+
+- A 3-notch gauge per player, fired by holding a D-pad direction: reinforcements, resupply, squad truck, vehicle delivery, mortar barrage, heavy armour.
+- **Red Faction**: Go to ground, Uprising.
+- **EDF**: Field medic, Elite squad, Air support, Orbital strike, Red alert.
+- **Marauders**: Loot, Rage.
+- An arrow shows the way to the vehicle you ordered.
+- Character voices and sounds when firing them.
+
+### Factions and versus
+
+- Each player plays for his character's faction: **Red Faction**, **EDF**, **Marauders** or **civilians**. NPCs treat each Mason by his side.
+- Only rebels recruit civilians or lose morale for killing them.
+- **Rival factions**: *Provoked* (allies until one really hurts the other, then enemies for 60 s) or *Enemies* (always PvP). Mason-vs-Mason score.
+- Respawn near a road 250 m away when killed by the other player.
+
+### Quality of life
+
+- Co-op menu fully usable with a controller.
+- **Photo mode**: free camera, pause, zoom, tilt, cinema bars, picture saved without the HUD.
+- Dead bodies and vehicle wrecks stay longer.
+- Teleport Mason #2 to player 1, automatic leash so both stay in the loaded world (not needed with dual streaming).
+- "Press Start to continue" on game popups, game keeps running when the window loses focus.
+
+## Controls
+
+- **Ⓑ + ✚▲**  or  `F4`  —  Co-op menu
+- **Ⓑ + ✚▼**  or  `F3`  —  Weapons, backpacks, ultimates
+- **Ⓑ + ✚▶**  —  Change character
+- **✚◀**  —  Shoulder swap
+- **Ⓨ + ✚▲**  or  `P`  —  Photo mode
+- **Hold ✚▼ / ✚▶ / ✚▲**  —  Ultimate I / II / III
+- **Hold Ⓨ**  or  `E`  —  Revive
+- `F1`  —  Advanced tools
+
+## Requirements
+
+1. Red Faction Guerrilla Re-MARS-tered (Steam or GOG).
+1. **SyncFaction with the Terraform Patch 1.07.5 (Unification).** The mod is made for that exact rfg.exe (SHA-256 7a82d2d0...e906af0e). The launcher warns you if your exe is not the right one.
+1. Two XInput controllers (player 1 can use keyboard and mouse).
+
+*Reconstructor (the mod loader) is included, in a modified build: no separate download.*
+
+## Installation
+
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.11-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+
+**By hand:**
+
+1. Back up your game folder.
+1. Download `RFG-Splitscreen-Coop-v0.11-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Start the game with **Launcher.exe**.
+1. Load a save, press **Ⓐ** on controller 2 and pick a character.
+
+*Uninstall: use the installer, or delete Launcher.exe and the Reconstructor folder.*
+
+## Known issues
+
+- By default the world loads around player 1, and Mason #2 is held within a leash distance (adjustable). Turn on **Dual streaming** in F4 > Options to lift it: it is new, and needs more memory and power.
+- Story missions and cutscenes are built for one player: Mason #2 can follow, but some scripts only see player 1.
+- Mars Survivor needs an arena: go where you want to fight, open F1 > Teleport and save the position. It then appears in F4 > Game modes.
+- In a race the two players cannot be more than about 400 m apart, so a bigger lead wins by knock-out.
+- Some fire and particle effects can flicker in splitscreen.
+- Single player only, no online co-op.
+
+Report bugs with the **CoopTools.log** file from the game folder.
+
+## Testers wanted
+
+I make this mod alone, so I have **never been able to test it with two people really playing at the same time**. If you play it with a friend, your report helps a lot, even a short one:
+- what you were both doing, and at what time it happened;
+- whether **Dual streaming** was on;
+- the **CoopTools.log** file from the game folder.
+
+"It worked fine for two hours" is a useful report too!
+
+## Coming next
+
+- Multi screen
+- Full keyboard support
+- PlayStation button prompts
+- More players
+
+## FAQ
+
+**Why did I make this mod?**
+
+> Simply for the love of split screen co-op in a game I like. Split screen is already rare, but an open world game with funny physics is even rarer.
+
+**Will there be online co-op?**
+
+> It is not the priority for now: there is already another project for online co-op.
+
+## Credits
+
+- **Reconstructor** by the rfg-modding community (MPL-2.0); the modified source is in [reconstructor-source](reconstructor-source).
+- **SyncFaction / Terraform Patch** by the RFG community.
+- **Red Faction Guerrilla** by Volition and THQ Nordic.
+
+## Source code
+
+The mod uses a modified build of Reconstructor: its source is in [reconstructor-source](reconstructor-source), under the Mozilla Public License 2.0 ([License.txt](reconstructor-source/License.txt)). The co-op plugin (`CoopTools.dll`) and the installer are separate works, and their source is not published for now.

@@ -1,0 +1,79 @@
+# Changelog
+
+## 0.11-beta (2026-12-25)
+
+### Added
+
+- Dual streaming (F4 > Options, off by default): the world loads around each Mason, so the two players can go as far apart as they like. It uses more memory and power.
+- Salvage challenges: 30 of them, three at a time per player (short, medium, long). They count in every mode and progress is saved. New Challenges tab in the F4 menu and in each player's own menu, where one can be swapped every 10 minutes.
+- Flyers: spawn an EDF flyer or bomber from F4 (Vehicles, EDF, Others), climb in and fly it. Left stick to move, look to turn, RT up, LT down (Space and Ctrl on the keyboard).
+- Riot shield: 3000 salvage in the armory (Backpacks tab), worn instead of a backpack by any character, and free for the EDF riot shield character. It blocks shots; put away with two-handed weapons.
+- A marker shows where the other Mason is, with his name and distance, when both are on the same side.
+- Characters speak with their own voice lines, and soldiers answer when an ultimate is fired.
+- The Masons play the game's own gestures: an EDF Mason orders civilians about, checks their papers and warns them, and they react. Every faction points out enemies, cheers and greets.
+- The Reconstructor in the armory for every faction.
+
+### Changed
+
+- The alert level follows both Masons: the nearer one counts, not only player 1.
+- Guards, traffic and passers-by appear around both Masons when they are far apart.
+
+### Fixed
+
+- Cars, trucks, dropped weapons and people no longer vanish close to a Mason or in front of him when the other one is far away.
+- Player 1's camera crossed the map when he got in a car, and the car could disappear.
+- Followers left behind could reappear next to the other Mason.
+- Crashes: driving a truck into a building, fast travel from the map with splitscreen on, big fights, an ultimate fired while using something.
+- A character change could leave a Mason missing until the save was reloaded.
+- Samanya, the Red Faction commander and the old coot could not be hurt when a Mason played them.
+- A crushed Mason counted as several deaths.
+- Mason #2 can take cover while moving (short press of LB towards a wall), and his camera follows the side he looks out of.
+- Player 1's camera could stay behind after fast travelling from the map.
+- Cloud shadows, fire and smoke flicker less when the Masons are far apart.
+- People in buildings and on bridges no longer jump from point to point when the Masons are far apart: enemies could land right on a player.
+- Dead bodies no longer vanish near a Mason, and far fewer empty cars are left on the roads.
+- Each Mason sees the colours, fog and dust of the area he is in, not those of player 1's area.
+- Things broken by one Mason no longer vanish instead of falling apart when the other one is far away, and Mason #2's rockets work far from player 1.
+- A vehicle crash could kill a Mason for no reason, leave his camera stuck or a radiation sound playing for good.
+- Followers stay in the vehicle and shoot from it when a fight begins, instead of getting out.
+- The radio line of a Jenkins or defence point could repeat for a long time, even far from it.
+- Player 1's car could flicker to a plain block.
+- A crash in big crowds, when a walker appeared.
+
+## 0.10-beta (2026-12-24)
+
+### Added
+
+- Mars Survivor: 30 waves in the arena of your choice, 3 lives each, salvage per kill and per wave, a weapon shop every 5 waves (pistol start) or your own gear.
+- Races between the two players to the map marker: countdown, position, gap and distance left in each half, knock-out at a 400 m lead, optional damage, salvage for the distance covered.
+- Kill bonuses that pay salvage: Road kill, Pack hunter, Death from above, Flying kill, Sharpshooter, Synchronized kill, Debris kill, Rescue kill, multi-kills and streaks.
+- Multiplayer announcer and multiplayer music in the campaign (options in F4).
+- Six ultimates: Go to ground and Uprising (Red Faction), Field medic and Elite squad (EDF), Loot and Rage (Marauders).
+- An arrow points to a vehicle ordered with an ultimate.
+- Four equipment sets per player and per faction.
+- The multiplayer EDF grunt with his full helmet and mask.
+
+### Changed
+
+- Redesigned F4 menu with tabs: Players, Options, Game modes.
+- Mason #2's view widens with speed, shakes on gear shifts, braking and landings, and rolls in a slide, as player 1's does.
+- Mason #2's camera is knocked sideways by rifle butts and shakes when he is shot (snipers, rail drivers and gauss rifles have their own shake).
+- Controller 2 rumble is softer, and small bumps no longer trigger it.
+- Dead bodies (16 instead of 7) and vehicle wrecks (12 instead of 6) stay longer.
+
+### Fixed
+
+- Mason #2 comes back as the same character after a reload.
+- Enemies no longer target a downed Mason.
+- A vehicle delivery that found no room on the road was lost: it now tries other places, and is refunded if none fits.
+- A game crash caused by some visual effects during big fights.
+- A game crash during long Mars Survivor runs, when a character moved against a body already removed.
+- Mason #2's walker no longer shakes player 1's screen when it lands or uses its jets.
+- Dropped weapons and shields no longer pile up in a Mars Survivor arena: they go after 30 s.
+- Mason #2's parked vehicle no longer disappears when player 1 walks away.
+- Light glows no longer flicker or show through walls in splitscreen.
+
+## 0.9-beta
+
+First public version: second player, splitscreen, HUD, vehicles, armory, ultimates, rival factions, personal salvage and
+photo mode.
