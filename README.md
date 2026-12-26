@@ -18,6 +18,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - **Magnet**: walls and floors go straight against each other. Turning by steps of 5 to 90 degrees.
 - **18 sets of walls, fences and walkways** can be used anywhere on the map.
 - **No more 200 prop limit.** The Reconstructor repairs a copied wall, or builds the rest of its building if you want.
+- The launcher **tells you when a new version is out**.
 - Fix: a Mason driving a tank keeps its gun when a follower climbs in.
 
 *Full list: [CHANGELOG.md](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/blob/main/CHANGELOG.md).*
@@ -190,6 +191,7 @@ I make this mod alone, so I have **never been able to test it with two people re
 - Magnet (START in build mode): a prop held near a placed one goes straight against it, for walls side by side, corners and floors on top.
 - Turning by steps of 5, 10, 15, 30, 45, 60, 70 or 90 degrees, or smoothly (Y + LB / RB).
 - 18 sets of walls, fences and walkways can be picked anywhere.
+- The launcher tells you when a new version is out and opens its download page. It only reads the public list of releases on GitHub.
 
 ### Changed
 
