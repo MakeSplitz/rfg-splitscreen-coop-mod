@@ -6,15 +6,13 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 **[Download the latest version](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/releases)** • [Changelog](CHANGELOG.md)
 
-## New in v0.11-beta
+## New in v0.12-beta
 
-- **Dual streaming**: the world loads around each Mason, go as far apart as you like (option, off by default).
-- **Flyers**: fly the EDF flyer and the bomber.
-- **30 salvage challenges**, three at a time for each player.
-- **Riot shield** for any character.
-- A **marker** shows where your friend is.
-- Characters use **their own voices and gestures**.
-- Many fixes: vehicles, weapons and people no longer vanish near a Mason, enemies no longer jump onto you, and several crashes are gone.
+- **Build mode**: place barrels, crates, fences, machines and furniture in the world, with a preview, snapping and a free camera.
+- **Saved constructions**: what you build comes back in the next sessions.
+- **Plans**: keep a construction, put it down anywhere, and **share it by sending its picture**.
+- 40 common props can be used **anywhere** on the map.
+- Fixes: Mason #2's walker right arm and camera speed, and debris that vanished while breaking.
 
 *Full list: [CHANGELOG.md](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/blob/main/CHANGELOG.md).*
 
@@ -34,6 +32,13 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 - **Races**: put a marker on the map, park side by side and start from the co-op menu. Countdown, live position and gap in each half, knock-out if you get too far ahead. Guns and ramming allowed, or switched off.
 - **Kill bonuses**: Road kill, Death from above, Flying kill, Debris kill, Rescue kill, Synchronized kill... each one pays salvage.
 - Multiplayer announcer and music, both optional.
+
+### Build mode
+
+- Place props as either player: turn, tilt, raise, snap, loose or fixed, with a free camera, undo and redo.
+- Up to **200 props**, saved between sessions outside your save game.
+- **Plans**: a construction with its picture. Put it down anywhere, or exactly where it was built.
+- **Share a plan with one picture**: it holds the plan itself. Put a friend's picture in the Plans folder and it is in your list. Send it as a file, not compressed by a chat app.
 
 ### Salvage and progression
 
@@ -98,6 +103,7 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 - **Ⓨ + ✚▲**  or  `P`  —  Photo mode
 - **Hold ✚▼ / ✚▶ / ✚▲**  —  Ultimate I / II / III
 - **Hold Ⓨ**  or  `E`  —  Revive
+- **Ⓨ + ✚▼**  —  Build mode (turned on in the menu for Mason #2)
 - `F1`  —  Advanced tools
 
 ## Requirements
@@ -110,12 +116,12 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.11-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.12-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.11-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.12-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -127,6 +133,7 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 - Story missions and cutscenes are built for one player: Mason #2 can follow, but some scripts only see player 1.
 - Mars Survivor needs an arena: go where you want to fight, open F1 > Teleport and save the position. It then appears in F4 > Game modes.
 - In a race the two players cannot be more than about 400 m apart, so a bigger lead wins by knock-out.
+- Build mode offers what the area has loaded, plus 40 common props anywhere. A plan can lack a piece if its model is too big for the memory budget (64 MB).
 - Some fire and particle effects can flicker in splitscreen.
 - Single player only, no online co-op.
 

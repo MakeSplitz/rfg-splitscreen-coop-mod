@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.12-beta (2026-12-27)
+
+### Added
+
+- Build mode (F4 > World > Props): place barrels, crates, fences, signs, machines and furniture, as either Mason. The prop shows in front of you first, with arrows: turn, tilt and raise it, bring it nearer or farther, leave it loose or fix it in place, snap it to steps to line pieces up. A free camera flies around while your Mason stays put.
+- The menu lists what the area has loaded, by category. 40 common props can be picked anywhere: the mod takes the model out of your own game files, a moment the first time.
+- Select a placed prop to move or delete it. The last 20 removals can be undone and redone.
+- Save what you built (Y + X): it comes back in the next sessions when a Mason is near. It is kept in a file of the mod, never in your save game. Up to 200 props, with a gauge, and a reminder when something is not saved.
+- Plans: keep a construction with its picture, then put it down again anywhere as often as you like, or exactly where it was built (START).
+- Share a plan by sending its picture: the picture holds the plan, and shows the sector and the position. The other player puts it in the Plans folder, which the props menu opens. Send it as a file: apps that compress pictures lose the plan.
+- Shortcuts: Y + D-pad down starts building, Y + D-pad up there opens the plans. Mason #2 has the shortcut once it is turned on in the menu.
+
+### Changed
+
+- The installer keeps your plans and placed props when it updates or removes the mod, unless you ask it to delete them.
+
+### Fixed
+
+- Mason #2 can strike with a walker's right arm (RB).
+- Pieces of a building or bridge vanish far less as they break when the two Masons are far apart: more pieces are kept, and old ones far from both Masons fade out to make room.
+- Mason #2's camera speed no longer drops with the frame rate.
+
 ## 0.11-beta (2026-12-25)
 
 ### Added
