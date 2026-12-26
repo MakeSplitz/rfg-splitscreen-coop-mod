@@ -5,6 +5,7 @@
 #include <filesystem>
 #include <vector>
 #include <bcrypt.h>
+#include "UpdateCheck.h"
 #pragma comment(lib, "bcrypt.lib")
 
 bool InjectHostDll(PROCESS_INFORMATION& processInfo);
@@ -50,6 +51,7 @@ int main()
 #else
     string rfgrPath = "./rfg.exe";
 #endif
+    std::future<string> newest = AskNewestVersion();
     string sha = FileSha256(rfgrPath);
     if (!sha.empty() && sha != kSupportedRfgSha256)
     {
@@ -62,6 +64,9 @@ int main()
         if (answer != IDYES)
             return 1;
     }
+
+    if (WantsUpdate(newest))
+        return 0;
 
     //Start RFGR in a suspended state to prepare it for injection
     PROCESS_INFORMATION processInfo;

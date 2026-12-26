@@ -1,6 +1,12 @@
 # Changelog
 
-## 0.13-beta (2026-12-27)
+## 0.13.1-beta (2026-12-26)
+
+### Added
+
+- The launcher tells you when a new version is out and opens its download page. It only reads the public list of releases on GitHub.
+
+## 0.13-beta (2026-12-26)
 
 ### Added
 

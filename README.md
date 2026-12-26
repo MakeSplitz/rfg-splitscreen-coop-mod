@@ -6,18 +6,19 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 | File | For |
 |---|---|
-| `RFG-Splitscreen-Coop-Installer-v0.13-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
-| `RFG-Splitscreen-Coop-v0.13-beta.zip` | Installing by hand |
+| `RFG-Splitscreen-Coop-Installer-v0.13.1-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.13.1-beta.zip` | Installing by hand |
 
 You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
-## New in v0.13-beta
+## New in v0.13.1-beta
 
 - **Copy a wall**: aim at a real building, choose the size of the section, and put it down anywhere.
 - **Whole buildings** of the area, in their own category.
 - **Magnet**: walls and floors go straight against each other. Turning by steps of 5 to 90 degrees.
 - **18 sets of walls, fences and walkways** can be used anywhere on the map.
 - **No more 200 prop limit.** The Reconstructor repairs a copied wall, or builds the rest of its building if you want.
+- The launcher **tells you when a new version is out**.
 - Fix: a Mason driving a tank keeps its gun when a follower climbs in.
 
 *Full list: [CHANGELOG.md](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/blob/main/CHANGELOG.md).*
@@ -124,12 +125,12 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.13-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.13.1-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.13-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.13.1-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -180,7 +181,11 @@ I make this mod alone, so I have **never been able to test it with two people re
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
 <details>
-<summary><b>Full changelog of 0.13-beta</b></summary>
+<summary><b>Full changelog of 0.13.1-beta and 0.13-beta</b></summary>
+
+**0.13.1-beta:** The launcher tells you when a new version is out and opens its download page. It only reads the public list of releases on GitHub.
+
+**0.13-beta:**
 
 ### Added
 
