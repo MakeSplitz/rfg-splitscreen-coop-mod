@@ -6,18 +6,19 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 | File | For |
 |---|---|
-| `RFG-Splitscreen-Coop-Installer-v0.12-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
-| `RFG-Splitscreen-Coop-v0.12-beta.zip` | Installing by hand |
+| `RFG-Splitscreen-Coop-Installer-v0.13-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.13-beta.zip` | Installing by hand |
 
 You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
-## New in v0.12-beta
+## New in v0.13-beta
 
-- **Build mode**: place barrels, crates, fences, machines and furniture in the world, with a preview, snapping and a free camera.
-- **Saved constructions**: what you build comes back in the next sessions.
-- **Plans**: keep a construction, put it down anywhere, and **share it by sending its picture**.
-- 40 common props can be used **anywhere** on the map.
-- Fixes: Mason #2's walker right arm and camera speed, and debris that vanished while breaking.
+- **Copy a wall**: aim at a real building, choose the size of the section, and put it down anywhere.
+- **Whole buildings** of the area, in their own category.
+- **Magnet**: walls and floors go straight against each other. Turning by steps of 5 to 90 degrees.
+- **18 sets of walls, fences and walkways** can be used anywhere on the map.
+- **No more 200 prop limit.** The Reconstructor repairs a copied wall, or builds the rest of its building if you want.
+- Fix: a Mason driving a tank keeps its gun when a follower climbs in.
 
 *Full list: [CHANGELOG.md](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/blob/main/CHANGELOG.md).*
 
@@ -41,7 +42,9 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 ### Build mode
 
 - Place props as either player: turn, tilt, raise, snap, loose or fixed, with a free camera, undo and redo.
-- Up to **200 props**, saved between sessions outside your save game.
+- **Copy a wall** of a real building by aiming at it, or put down **whole buildings** of the area.
+- **Magnet** and turning by steps, to line walls and floors up.
+- As many props as the game has room for, saved between sessions outside your save game.
 - **Plans**: a construction with its picture. Put it down anywhere, or exactly where it was built.
 - **Share a plan with one picture**: it holds the plan itself. Put a friend's picture in the Plans folder and it is in your list. Send it as a file, not compressed by a chat app.
 
@@ -121,12 +124,12 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.12-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.13-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.12-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.13-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -138,7 +141,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - Story missions and cutscenes are built for one player: Mason #2 can follow, but some scripts only see player 1.
 - Mars Survivor needs an arena: go where you want to fight, open F1 > Teleport and save the position. It then appears in F4 > Game modes.
 - In a race the two players cannot be more than about 400 m apart, so a bigger lead wins by knock-out.
-- Build mode offers what the area has loaded, plus 40 common props anywhere. A plan can lack a piece if its model is too big for the memory budget (64 MB).
+- Build mode offers what the area has loaded, plus 40 common props and 18 sets of walls anywhere. Whole buildings and copied walls only show where the area has their building loaded, in plans too. A shared plan with copied walls needs v0.13 on both sides.
 - Some fire and particle effects can flicker in splitscreen.
 - Single player only, no online co-op.
 
@@ -177,26 +180,23 @@ I make this mod alone, so I have **never been able to test it with two people re
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
 <details>
-<summary><b>Full changelog of 0.12-beta</b></summary>
+<summary><b>Full changelog of 0.13-beta</b></summary>
 
 ### Added
 
-- Build mode (F4 > World > Props): place barrels, crates, fences, signs, machines and furniture, as either Mason. The prop shows in front of you first, with arrows: turn, tilt and raise it, bring it nearer or farther, leave it loose or fix it in place, snap it to steps to line pieces up. A free camera flies around while your Mason stays put.
-- The menu lists what the area has loaded, by category. 40 common props can be picked anywhere: the mod takes the model out of your own game files, a moment the first time.
-- Select a placed prop to move or delete it. The last 20 removals can be undone and redone.
-- Save what you built (Y + X): it comes back in the next sessions when a Mason is near. It is kept in a file of the mod, never in your save game. Up to 200 props, with a gauge, and a reminder when something is not saved.
-- Plans: keep a construction with its picture, then put it down again anywhere as often as you like, or exactly where it was built (START).
-- Share a plan by sending its picture: the picture holds the plan, and shows the sector and the position. The other player puts it in the Plans folder, which the props menu opens. Send it as a file: apps that compress pictures lose the plan.
-- Shortcuts: Y + D-pad down starts building, Y + D-pad up there opens the plans. Mason #2 has the shortcut once it is turned on in the menu.
+- Build mode: copy a wall of a real building (select, then START). Aim at it, make the section narrower, wider, lower or taller, and put the copy down anywhere. The building stays as it is, and the copy stops bullets, breaks, and is kept in saves and plans like any prop.
+- Buildings category: every building the area has loaded, whole, to put down anywhere near.
+- The Reconstructor only repairs a copied wall, or builds the rest of its building: a switch in F4 > World > Props > More.
+- Magnet (START in build mode): a prop held near a placed one goes straight against it, for walls side by side, corners and floors on top.
+- Turning by steps of 5, 10, 15, 30, 45, 60, 70 or 90 degrees, or smoothly (Y + LB / RB).
+- 18 sets of walls, fences and walkways can be picked anywhere.
 
 ### Changed
 
-- The installer keeps your plans and placed props when it updates or removes the mod, unless you ask it to delete them.
+- No more limit of 200 props: only the room left in the game counts.
 
 ### Fixed
 
-- Mason #2 can strike with a walker's right arm (RB).
-- Pieces of a building or bridge vanish far less as they break when the two Masons are far apart: more pieces are kept, and old ones far from both Masons fade out to make room.
-- Mason #2's camera speed no longer drops with the frame rate.
+- A Mason driving a tank keeps its gun when a follower climbs in.
 
 </details>

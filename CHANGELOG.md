@@ -1,6 +1,25 @@
 # Changelog
 
-## 0.12-beta (2026-12-27)
+## 0.13-beta (2026-12-27)
+
+### Added
+
+- Build mode: copy a wall of a real building (select, then START). Aim at it, make the section narrower, wider, lower or taller, and put the copy down anywhere. The building stays as it is, and the copy stops bullets, breaks, and is kept in saves and plans like any prop.
+- Buildings category: every building the area has loaded, whole, to put down anywhere near.
+- The Reconstructor only repairs a copied wall, or builds the rest of its building: a switch in F4 > World > Props > More.
+- Magnet (START in build mode): a prop held near a placed one goes straight against it, for walls side by side, corners and floors on top.
+- Turning by steps of 5, 10, 15, 30, 45, 60, 70 or 90 degrees, or smoothly (Y + LB / RB).
+- 18 sets of walls, fences and walkways can be picked anywhere.
+
+### Changed
+
+- No more limit of 200 props: only the room left in the game counts.
+
+### Fixed
+
+- A Mason driving a tank keeps its gun when a follower climbs in.
+
+## 0.12-beta (2026-12-26)
 
 ### Added
 
