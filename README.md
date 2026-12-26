@@ -1,10 +1,15 @@
-# Red Faction Guerrilla Re-MARS-tered: local splitscreen co-op
-
 Play the campaign world of Mars with a friend on the same PC: two Masons, two cameras, two HUDs, and everything you can smash.
 
 **2 players • 2 controllers • 1 couch**
 
-**[Download the latest version](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/releases)** • [Changelog](CHANGELOG.md)
+## Download
+
+| File | For |
+|---|---|
+| `RFG-Splitscreen-Coop-Installer-v0.12-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.12-beta.zip` | Installing by hand |
+
+You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
 ## New in v0.12-beta
 
@@ -167,10 +172,31 @@ I make this mod alone, so I have **never been able to test it with two people re
 
 ## Credits
 
-- **Reconstructor** by the rfg-modding community (MPL-2.0); the modified source is in [reconstructor-source](reconstructor-source).
+- **Reconstructor** by the rfg-modding community (MPL-2.0); the modified source is in the zip and in [this repository](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/tree/main/reconstructor-source).
 - **SyncFaction / Terraform Patch** by the RFG community.
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
-## Source code
+<details>
+<summary><b>Full changelog of 0.12-beta</b></summary>
 
-The mod uses a modified build of Reconstructor: its source is in [reconstructor-source](reconstructor-source), under the Mozilla Public License 2.0 ([License.txt](reconstructor-source/License.txt)). The co-op plugin (`CoopTools.dll`) and the installer are separate works, and their source is not published for now.
+### Added
+
+- Build mode (F4 > World > Props): place barrels, crates, fences, signs, machines and furniture, as either Mason. The prop shows in front of you first, with arrows: turn, tilt and raise it, bring it nearer or farther, leave it loose or fix it in place, snap it to steps to line pieces up. A free camera flies around while your Mason stays put.
+- The menu lists what the area has loaded, by category. 40 common props can be picked anywhere: the mod takes the model out of your own game files, a moment the first time.
+- Select a placed prop to move or delete it. The last 20 removals can be undone and redone.
+- Save what you built (Y + X): it comes back in the next sessions when a Mason is near. It is kept in a file of the mod, never in your save game. Up to 200 props, with a gauge, and a reminder when something is not saved.
+- Plans: keep a construction with its picture, then put it down again anywhere as often as you like, or exactly where it was built (START).
+- Share a plan by sending its picture: the picture holds the plan, and shows the sector and the position. The other player puts it in the Plans folder, which the props menu opens. Send it as a file: apps that compress pictures lose the plan.
+- Shortcuts: Y + D-pad down starts building, Y + D-pad up there opens the plans. Mason #2 has the shortcut once it is turned on in the menu.
+
+### Changed
+
+- The installer keeps your plans and placed props when it updates or removes the mod, unless you ask it to delete them.
+
+### Fixed
+
+- Mason #2 can strike with a walker's right arm (RB).
+- Pieces of a building or bridge vanish far less as they break when the two Masons are far apart: more pieces are kept, and old ones far from both Masons fade out to make room.
+- Mason #2's camera speed no longer drops with the frame rate.
+
+</details>
