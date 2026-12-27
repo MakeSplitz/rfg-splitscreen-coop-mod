@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.15-beta (2026-12-27)
+
+### Added
+
+- Split layout, in F4 > Options: side by side or top / bottom on any screen, saved. Auto stays top / bottom on 16:9 and 21:9. Side by side on those, both views are wider so the tall halves show enough.
+- Weapon display, in F4 > Options: with names as before, or icons only, laid out as the pad's buttons and in their colours. Auto uses the icons when a half is narrow.
+- Character choice: the same character's outfits are one card now. D-pad down goes to his outfits, then to what he wears (hat, helmet, hair, armband...): none, random or one of them. 60 new pictures, so everyone shows as they are, the campaign's soldiers included.
+- Winch: a cable between two vehicles, or a vehicle and a loose object. On foot, D-pad down twice hooks what you aim at, twice again hooks the other end, or get in a vehicle to hook it to yours. At the wheel, hold D-pad down to wind it in, up to let it out, down twice to let it go. Hook a building and pull: the piece of wall around the hook comes off and stays on the cable, a bigger one for a heavier vehicle. It snaps if you pull too hard.
+- F4 vehicles page: pictures, labels down the side by faction and by type with their colours (LB / RB, LT / RT). A new icon for Vehicle delivery, with the car of your garage in the menu.
+- Garage, a tab of the weapons menu: 42 vehicles with their pictures. Buy one with your salvage, once, then choose it: Vehicle delivery (level 2) brings that car, Heavy armour (level 3) that tank or walker, parked behind you. Without a choice they work as before.
+- Ping: D-pad up twice marks the enemy, vehicle or place you look at, in both views, with its distance, for 14 s. It follows what moves and shows through walls; out of view, an arrow points to it. Also from a drone or a satellite. Rivals do not see yours.
+- Gravity gun, with the backpacks in the armory: LB (short press) pulls in the loose thing you aim at (debris, props, items, vehicles). RT throws it (the longer you hold it, the harder), LB lets it go, D-pad up / down holds it farther or nearer, left / right turns it, LT + D-pad tilts it. It takes soldiers too, alive or dead: they are hurt when thrown into a wall, and whoever a thrown thing hits counts as your hit. LT with LB held pulls in everything loose around in a whirl, RT throws it all. It is banned at first: the host allows it in F4 > Options > Banned weapons.
+- Singularity bomb in the weapons menu (2000 salvage): the EDF's mine that pulls everything in before it blows.
+- Red Faction ultimate, level 2: Kamikaze drone. You fly a home-made drone for 30 s, in and out of buildings, and blow it with A (RB: faster, for twice the battery). Shot, it falls and blows where it lands. The camera stays to show the blast.
+- Ultimate for all sides, level 2: Bubble shield. A generator in front of you holds a dome for 15 s, with a hum that climbs until it burns out. Bullets, projectiles, blasts and debris stop at it, from both sides; people walk through.
+- Marauder ultimate, level 3: Meteor shower. Burning rocks fall for 16 s on the place you look at, up to 90 m away, and a huge one ends it.
+- EDF ultimate, level 3: Gunship. The EDF bomber circles the place you look at for 45 s and you man its guns: 25 mm, 40 mm and 105 mm (Y), LT zooms. The other Mason sees its health and can shoot it down (3 rockets, 100 salvage); the rocket launcher locks on it up to 350 m away. A missile warning sounds in the bomber, and X throws one of its 3 salvos of flares: no lock for 6 s, and rockets on their way lose it.
+- EDF ultimate, level 2: Guided missile. You steer it from its nose camera for 16 s at most: RT speeds it up and LT slows it down, A blows it. The others see it fly by. The picture goes 170 m away from you, it blows at 230 m.
+- Red Faction ultimate, level 3: Hacked satellite. The EDF's satellite strike with a stolen display, for 20 s instead of 40.
+
 ## 0.14-beta (2026-12-27)
 
 ### Added

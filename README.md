@@ -6,20 +6,21 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 | File | For |
 |---|---|
-| `RFG-Splitscreen-Coop-Installer-v0.14-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
-| `RFG-Splitscreen-Coop-v0.14-beta.zip` | Installing by hand |
+| `RFG-Splitscreen-Coop-Installer-v0.15-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.15-beta.zip` | Installing by hand |
 
 You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
-## New in v0.14-beta
+## New in v0.15-beta
 
-- **Satellite strike**, a new EDF ultimate: your half of the screen looks down from orbit, with x-ray, and you call the artillery rounds yourself.
-- **Build mode, several props at once**: select them, then move, copy, repair or delete them together. The magnet works for groups and plans too.
-- **Search** the props by name, with the keyboard or the controller.
-- What you build is now **saved on its own**.
-- **Grenades** in the armory, for both players.
-- Fix: all of player 1's weapons are kept when a character is changed, with no empty slot.
-- Fix: Mason #2 can take the wheel back when player 1 sits as passenger.
+- **Six new ultimates**: Guided missile and Gunship (EDF), Kamikaze drone and Hacked satellite (Red Faction), Meteor shower (Marauders), Bubble shield (everyone).
+- **Winch**: a cable between two vehicles, or a vehicle and a loose object. Hook a building and tear the wall off.
+- **Gravity gun**: pull, throw and turn debris, vehicles and soldiers. The host allows it in the menu. And the EDF's **singularity bomb** in the armory.
+- **Garage**: 42 vehicles to buy with your salvage and have delivered by your ultimates.
+- **Ping** an enemy, a vehicle or a place for the other player.
+- **Split layout**: side by side or top / bottom on any screen, 16:9 included, and an **icons only** weapon display.
+- **Character choice**: one card per character, with his outfits and what he wears (hat, helmet, hair...) on D-pad down, and a picture for everyone.
+- Vehicle spawner with pictures, by faction and type.
 
 *Full list: [CHANGELOG.md](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/blob/main/CHANGELOG.md).*
 
@@ -29,7 +30,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 - A real second player (**Mason #2**), not an AI puppet: walks, sprints, jumps, crouches, aims with his own camera, shoots, melees, uses the sledgehammer.
 - Join from controller 2: press **Ⓐ**, pick a faction, then a character. Leave and rejoin at any time.
-- **100+ playable characters**: Alec Mason, campaign heroes and villains, EDF, Marauders, civilians, multiplayer and DLC characters, with their outfit variants. Change character live.
+- **100+ playable characters**: Alec Mason, campaign heroes and villains, EDF, Marauders, civilians, multiplayer and DLC characters, with their outfits. Choose what they wear: hat, helmet, hair, armband. Change character live.
 - Health by character, **revive** a downed ally, team wipe only when both fall.
 - Each player keeps his own weapons, backpacks and sledgehammer.
 
@@ -59,10 +60,11 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ### Splitscreen
 
-- One window, side by side on wide screens or top / bottom on 16:9, or a second window for Mason #2.
-- **A modern HUD per player**: segmented health, ammo, **Ⓧ** **Ⓨ** **Ⓑ** **Ⓐ** weapon slots with icons, reticle per weapon family (red on enemies), alert level, faction badge, pickup messages, low health effect, "Killed by" screen with kill cam.
+- One window, side by side or top / bottom on any screen (automatic, or your choice), or a second window for Mason #2.
+- **A modern HUD per player**: segmented health, ammo, **Ⓧ** **Ⓨ** **Ⓑ** **Ⓐ** weapon slots with icons (names or icons only), reticle per weapon family (red on enemies), alert level, faction badge, pickup messages, low health effect, "Killed by" screen with kill cam.
 - **Dual streaming** (option): the world loads around each Mason, with no distance limit between the two players.
 - A marker with the name and distance of the other Mason, for allies.
+- **Ping** enemies, vehicles and places for the other player, seen in both views.
 - Per-player scopes (sniper, rail driver x-ray), field of view slider per player.
 - **Dynamic camera**: smooth follow, crouch, sprint and driving views that widen with speed, camera shakes on landings and hits, shoulder swap.
 - **Controller 2 rumble**: shots, explosions, melee hits, crashes.
@@ -73,19 +75,22 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - Mason #2 drives cars, trucks, tanks and walkers, uses turrets, rides as passenger, hijacks vehicles.
 - **Fly** the EDF flyer and the bomber (both players).
 - **Vehicle spawner** in the co-op menu: every vehicle of the game by faction and type, for either player.
+- **Garage**: buy vehicles with your salvage, and your ultimates deliver them.
+- **Winch**: tow vehicles and objects, wind the cable in, tear walls off buildings.
 - **Repair** the players' vehicles from the menu.
 
 ### Weapons menu
 
-- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, grenades, sledgehammer choice.
+- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, grenades, singularity bomb, sledgehammer choice.
+- **Gravity gun** (banned until the host allows it): pull, throw and turn debris, vehicles and soldiers.
 - Host option: **ban weapons** for both players.
 
 ### Ultimates
 
-- A 3-notch gauge per player, fired by holding a D-pad direction: reinforcements, resupply, squad truck, vehicle delivery, mortar barrage, heavy armour.
-- **Red Faction**: Go to ground, Uprising.
-- **EDF**: Field medic, Elite squad, Air support, Orbital strike, Red alert, Satellite strike.
-- **Marauders**: Loot, Rage.
+- A 3-notch gauge per player, fired by holding a D-pad direction: reinforcements, resupply, squad truck, vehicle delivery, bubble shield, mortar barrage, heavy armour.
+- **Red Faction**: Go to ground, Uprising, Kamikaze drone, Hacked satellite.
+- **EDF**: Field medic, Elite squad, Air support, Guided missile, Orbital strike, Red alert, Satellite strike, Gunship.
+- **Marauders**: Loot, Rage, Meteor shower.
 - An arrow shows the way to the vehicle you ordered.
 - Character voices and sounds when firing them.
 
@@ -112,6 +117,9 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - **✚◀**  —  Shoulder swap
 - **Ⓨ + ✚▲**  or  `P`  —  Photo mode
 - **Hold ✚▼ / ✚▶ / ✚▲**  —  Ultimate I / II / III
+- **✚▲ twice**  —  Ping
+- **✚▼ twice**  —  Winch: hook, then hook the other end. At the wheel, hold ✚▼ / ✚▲ to wind in / let out
+- **LB**, then **RT**  —  Gravity gun: pull, then throw
 - **Hold Ⓨ**  or  `E`  —  Revive
 - **Ⓨ + ✚▼**  —  Build mode (turned on in the menu for Mason #2)
 - `F1`  —  Advanced tools
@@ -126,12 +134,12 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.14-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.15-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.14-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.15-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -182,22 +190,24 @@ I make this mod alone, so I have **never been able to test it with two people re
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
 <details>
-<summary><b>Full changelog of 0.14-beta</b></summary>
+<summary><b>Full changelog of 0.15-beta</b></summary>
 
 ### Added
 
-- Build mode, select: choose several props (RB one by one, LB everything that touches the one you look at), then move, copy or delete them together. B puts them back where they were.
-- Copy a single placed prop (select, D-pad up).
-- Repair placed props: the one you look at or the chosen ones come back whole (select, D-pad down).
-- The magnet works for a group and for a plan too.
-- EDF ultimate, level 3: Satellite strike. Your half of the screen looks down from above for 40 s, without the fog, with x-ray and a square on everyone alive (your HUD is hidden meanwhile): aim, and call an artillery round a second. Your character stays where you left them and can be hurt. Leaving early (B) gives back the part of the gauge you did not use.
-- Placed props are saved on their own after each change (Props > More to turn it off). What a fight destroys comes back at the next load.
-- Grenades: in the armory for everyone, and given to an EDF soldier with a free slot in place of the kind he could not throw. Four of them, 1.5 s fuse, they bounce.
-- Props menu: search by name in every category, with the keyboard or letters to press on a controller.
-
-### Fixed
-
-- Mason #2 (and Mason after a change of character) gets all of player 1's weapons: the last one was missing when his own starting weapon took its slot, or an EDF soldier was left with an empty slot and nothing in hand.
-- Mason #2 can take the wheel back when player 1 sits in the passenger seat, and an NPC leaves him a passenger seat when all are taken.
+- Split layout, in F4 > Options: side by side or top / bottom on any screen, saved. Auto stays top / bottom on 16:9 and 21:9. Side by side on those, both views are wider so the tall halves show enough.
+- Weapon display, in F4 > Options: with names as before, or icons only, laid out as the pad's buttons and in their colours. Auto uses the icons when a half is narrow.
+- Character choice: the same character's outfits are one card now. D-pad down goes to his outfits, then to what he wears (hat, helmet, hair, armband...): none, random or one of them. 60 new pictures, so everyone shows as they are, the campaign's soldiers included.
+- Winch: a cable between two vehicles, or a vehicle and a loose object. On foot, D-pad down twice hooks what you aim at, twice again hooks the other end, or get in a vehicle to hook it to yours. At the wheel, hold D-pad down to wind it in, up to let it out, down twice to let it go. Hook a building and pull: the piece of wall around the hook comes off and stays on the cable, a bigger one for a heavier vehicle. It snaps if you pull too hard.
+- F4 vehicles page: pictures, labels down the side by faction and by type with their colours (LB / RB, LT / RT). A new icon for Vehicle delivery, with the car of your garage in the menu.
+- Garage, a tab of the weapons menu: 42 vehicles with their pictures. Buy one with your salvage, once, then choose it: Vehicle delivery (level 2) brings that car, Heavy armour (level 3) that tank or walker, parked behind you. Without a choice they work as before.
+- Ping: D-pad up twice marks the enemy, vehicle or place you look at, in both views, with its distance, for 14 s. It follows what moves and shows through walls; out of view, an arrow points to it. Also from a drone or a satellite. Rivals do not see yours.
+- Gravity gun, with the backpacks in the armory: LB (short press) pulls in the loose thing you aim at (debris, props, items, vehicles). RT throws it (the longer you hold it, the harder), LB lets it go, D-pad up / down holds it farther or nearer, left / right turns it, LT + D-pad tilts it. It takes soldiers too, alive or dead: they are hurt when thrown into a wall, and whoever a thrown thing hits counts as your hit. LT with LB held pulls in everything loose around in a whirl, RT throws it all. It is banned at first: the host allows it in F4 > Options > Banned weapons.
+- Singularity bomb in the weapons menu (2000 salvage): the EDF's mine that pulls everything in before it blows.
+- Red Faction ultimate, level 2: Kamikaze drone. You fly a home-made drone for 30 s, in and out of buildings, and blow it with A (RB: faster, for twice the battery). Shot, it falls and blows where it lands. The camera stays to show the blast.
+- Ultimate for all sides, level 2: Bubble shield. A generator in front of you holds a dome for 15 s, with a hum that climbs until it burns out. Bullets, projectiles, blasts and debris stop at it, from both sides; people walk through.
+- Marauder ultimate, level 3: Meteor shower. Burning rocks fall for 16 s on the place you look at, up to 90 m away, and a huge one ends it.
+- EDF ultimate, level 3: Gunship. The EDF bomber circles the place you look at for 45 s and you man its guns: 25 mm, 40 mm and 105 mm (Y), LT zooms. The other Mason sees its health and can shoot it down (3 rockets, 100 salvage); the rocket launcher locks on it up to 350 m away. A missile warning sounds in the bomber, and X throws one of its 3 salvos of flares: no lock for 6 s, and rockets on their way lose it.
+- EDF ultimate, level 2: Guided missile. You steer it from its nose camera for 16 s at most: RT speeds it up and LT slows it down, A blows it. The others see it fly by. The picture goes 170 m away from you, it blows at 230 m.
+- Red Faction ultimate, level 3: Hacked satellite. The EDF's satellite strike with a stolen display, for 20 s instead of 40.
 
 </details>
