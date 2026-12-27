@@ -111,10 +111,31 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Controls
 
+![Controller, on foot](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-1-on-foot.png)
+
+<details>
+<summary><b>More: winch, flyers, gravity gun, ultimates, build mode, photo mode, menus</b></summary>
+
+![Controller: winch and flyers](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-2-winch-and-flyers.png)
+
+![Controller: gravity gun](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-3-gravity-gun.png)
+
+![Controller: piloted ultimates](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-4-piloted-ultimates.png)
+
+![Controller: build mode](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-5-build-mode.png)
+
+![Controller: build mode, selecting](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-6-build-mode-selecting.png)
+
+![Controller: photo mode](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-7-photo-mode.png)
+
+![Controller: menus](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-8-menus.png)
+
+</details>
+
 - **Ⓑ + ✚▲**  or  `F4`  —  Co-op menu
 - **Ⓑ + ✚▼**  or  `F3`  —  Weapons, backpacks, ultimates
 - **Ⓑ + ✚▶**  —  Change character
-- **✚◀**  —  Shoulder swap
+- **✚◀**  —  Shoulder swap (Mason #2)
 - **Ⓨ + ✚▲**  or  `P`  —  Photo mode
 - **Hold ✚▼ / ✚▶ / ✚▲**  —  Ultimate I / II / III
 - **✚▲ twice**  —  Ping
