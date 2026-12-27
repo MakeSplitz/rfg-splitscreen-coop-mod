@@ -6,20 +6,20 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 | File | For |
 |---|---|
-| `RFG-Splitscreen-Coop-Installer-v0.13.1-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
-| `RFG-Splitscreen-Coop-v0.13.1-beta.zip` | Installing by hand |
+| `RFG-Splitscreen-Coop-Installer-v0.14-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.14-beta.zip` | Installing by hand |
 
 You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
-## New in v0.13.1-beta
+## New in v0.14-beta
 
-- **Copy a wall**: aim at a real building, choose the size of the section, and put it down anywhere.
-- **Whole buildings** of the area, in their own category.
-- **Magnet**: walls and floors go straight against each other. Turning by steps of 5 to 90 degrees.
-- **18 sets of walls, fences and walkways** can be used anywhere on the map.
-- **No more 200 prop limit.** The Reconstructor repairs a copied wall, or builds the rest of its building if you want.
-- The launcher **tells you when a new version is out**.
-- Fix: a Mason driving a tank keeps its gun when a follower climbs in.
+- **Satellite strike**, a new EDF ultimate: your half of the screen looks down from orbit, with x-ray, and you call the artillery rounds yourself.
+- **Build mode, several props at once**: select them, then move, copy, repair or delete them together. The magnet works for groups and plans too.
+- **Search** the props by name, with the keyboard or the controller.
+- What you build is now **saved on its own**.
+- **Grenades** in the armory, for both players.
+- Fix: all of player 1's weapons are kept when a character is changed, with no empty slot.
+- Fix: Mason #2 can take the wheel back when player 1 sits as passenger.
 
 *Full list: [CHANGELOG.md](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/blob/main/CHANGELOG.md).*
 
@@ -45,7 +45,8 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - Place props as either player: turn, tilt, raise, snap, loose or fixed, with a free camera, undo and redo.
 - **Copy a wall** of a real building by aiming at it, or put down **whole buildings** of the area.
 - **Magnet** and turning by steps, to line walls and floors up.
-- As many props as the game has room for, saved between sessions outside your save game.
+- **Select several props** to move, copy, repair or delete them together. Search by name.
+- As many props as the game has room for, saved on their own between sessions, outside your save game.
 - **Plans**: a construction with its picture. Put it down anywhere, or exactly where it was built.
 - **Share a plan with one picture**: it holds the plan itself. Put a friend's picture in the Plans folder and it is in your list. Send it as a file, not compressed by a chat app.
 
@@ -76,14 +77,14 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ### Weapons menu
 
-- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, sledgehammer choice.
+- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, grenades, sledgehammer choice.
 - Host option: **ban weapons** for both players.
 
 ### Ultimates
 
 - A 3-notch gauge per player, fired by holding a D-pad direction: reinforcements, resupply, squad truck, vehicle delivery, mortar barrage, heavy armour.
 - **Red Faction**: Go to ground, Uprising.
-- **EDF**: Field medic, Elite squad, Air support, Orbital strike, Red alert.
+- **EDF**: Field medic, Elite squad, Air support, Orbital strike, Red alert, Satellite strike.
 - **Marauders**: Loot, Rage.
 - An arrow shows the way to the vehicle you ordered.
 - Character voices and sounds when firing them.
@@ -125,12 +126,12 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.13.1-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.14-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.13.1-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.14-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -181,27 +182,22 @@ I make this mod alone, so I have **never been able to test it with two people re
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
 <details>
-<summary><b>Full changelog of 0.13.1-beta and 0.13-beta</b></summary>
-
-**0.13.1-beta:** The launcher tells you when a new version is out and opens its download page. It only reads the public list of releases on GitHub.
-
-**0.13-beta:**
+<summary><b>Full changelog of 0.14-beta</b></summary>
 
 ### Added
 
-- Build mode: copy a wall of a real building (select, then START). Aim at it, make the section narrower, wider, lower or taller, and put the copy down anywhere. The building stays as it is, and the copy stops bullets, breaks, and is kept in saves and plans like any prop.
-- Buildings category: every building the area has loaded, whole, to put down anywhere near.
-- The Reconstructor only repairs a copied wall, or builds the rest of its building: a switch in F4 > World > Props > More.
-- Magnet (START in build mode): a prop held near a placed one goes straight against it, for walls side by side, corners and floors on top.
-- Turning by steps of 5, 10, 15, 30, 45, 60, 70 or 90 degrees, or smoothly (Y + LB / RB).
-- 18 sets of walls, fences and walkways can be picked anywhere.
-
-### Changed
-
-- No more limit of 200 props: only the room left in the game counts.
+- Build mode, select: choose several props (RB one by one, LB everything that touches the one you look at), then move, copy or delete them together. B puts them back where they were.
+- Copy a single placed prop (select, D-pad up).
+- Repair placed props: the one you look at or the chosen ones come back whole (select, D-pad down).
+- The magnet works for a group and for a plan too.
+- EDF ultimate, level 3: Satellite strike. Your half of the screen looks down from above for 40 s, without the fog, with x-ray and a square on everyone alive (your HUD is hidden meanwhile): aim, and call an artillery round a second. Your character stays where you left them and can be hurt. Leaving early (B) gives back the part of the gauge you did not use.
+- Placed props are saved on their own after each change (Props > More to turn it off). What a fight destroys comes back at the next load.
+- Grenades: in the armory for everyone, and given to an EDF soldier with a free slot in place of the kind he could not throw. Four of them, 1.5 s fuse, they bounce.
+- Props menu: search by name in every category, with the keyboard or letters to press on a controller.
 
 ### Fixed
 
-- A Mason driving a tank keeps its gun when a follower climbs in.
+- Mason #2 (and Mason after a change of character) gets all of player 1's weapons: the last one was missing when his own starting weapon took its slot, or an EDF soldier was left with an empty slot and nothing in hand.
+- Mason #2 can take the wheel back when player 1 sits in the passenger seat, and an NPC leaves him a passenger seat when all are taken.
 
 </details>

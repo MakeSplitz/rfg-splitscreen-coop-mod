@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.14-beta (2026-12-27)
+
+### Added
+
+- Build mode, select: choose several props (RB one by one, LB everything that touches the one you look at), then move, copy or delete them together. B puts them back where they were.
+- Copy a single placed prop (select, D-pad up).
+- Repair placed props: the one you look at or the chosen ones come back whole (select, D-pad down).
+- The magnet works for a group and for a plan too.
+- EDF ultimate, level 3: Satellite strike. Your half of the screen looks down from above for 40 s, without the fog, with x-ray and a square on everyone alive (your HUD is hidden meanwhile): aim, and call an artillery round a second. Your character stays where you left them and can be hurt. Leaving early (B) gives back the part of the gauge you did not use.
+- Placed props are saved on their own after each change (Props > More to turn it off). What a fight destroys comes back at the next load.
+- Grenades: in the armory for everyone, and given to an EDF soldier with a free slot in place of the kind he could not throw. Four of them, 1.5 s fuse, they bounce.
+- Props menu: search by name in every category, with the keyboard or letters to press on a controller.
+
+### Fixed
+
+- Mason #2 (and Mason after a change of character) gets all of player 1's weapons: the last one was missing when his own starting weapon took its slot, or an EDF soldier was left with an empty slot and nothing in hand.
+- Mason #2 can take the wheel back when player 1 sits in the passenger seat, and an NPC leaves him a passenger seat when all are taken.
+
 ## 0.13.1-beta (2026-12-26)
 
 ### Added
