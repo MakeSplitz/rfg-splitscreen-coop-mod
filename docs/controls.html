@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Splitscreen co-op controls</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:dark;--bg:#7a2c14;--deep:#2a1009;--ink:#fff3e8;--soft:#f0c3a4;--hot:#ffc21a;--box:#2a1009e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;color:var(--ink);background:var(--bg);font:17px/1.35 Bahnschrift,"DIN Alternate","Barlow Semi Condensed","Roboto Condensed","Segoe UI",sans-serif;overflow-x:clip}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+main{max-width:1600px;margin:auto;padding:26px 36px;position:relative;display:flex;flex-direction:column;min-height:min(100vh,1000px)}
+h1{margin:0;font-size:40px;line-height:1.05;font-weight:700}
+header p{margin:4px 0 0;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+button{font:inherit;color:var(--ink);background:var(--box);border:0;border-radius:6px;min-height:44px;padding:8px 18px;cursor:pointer}
+button:hover{background:#4a1d10}button[aria-pressed=true]{background:var(--hot);color:#2a1009;font-weight:700}
+button:focus-visible,.box:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#stage{position:relative;flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);gap:0 44px;align-items:center;margin-top:16px}
+.col{display:grid;gap:14px;z-index:2}
+#mid{display:grid;gap:26px;z-index:1}#top{display:flex;justify-content:center;gap:20px;z-index:2;min-height:20px}
+#lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#lines path{fill:none;stroke:var(--hot);stroke-width:2.5}#lines circle{fill:var(--hot);stroke:var(--deep);stroke-width:2}
+#lines .under{stroke:var(--deep);stroke-width:6}#lines .off{opacity:.18}
+.box{background:var(--box);border-radius:8px;padding:9px 14px;transition:opacity .15s,background .15s}
+.box div{display:flex;align-items:center;gap:12px;padding:4px 0}.box span.t{flex:1}
+.k{display:inline-flex;align-items:center;gap:5px;flex:none}.k i{font-style:normal;color:var(--soft);font-size:15px}
+.k svg{display:block}
+.dim .box:not(.on){opacity:.35}.box.on{background:#4a1d10}
+#pad{width:100%;display:block;overflow:visible;filter:none}
+#pad [data-b]{cursor:pointer}#pad .lit{display:none}#pad .use .lit{display:block}#pad .now .lit{stroke:#fff;stroke-width:9}
+footer{color:var(--soft);font-size:15px;margin-top:14px}
+.shot nav{display:none}.shot main{width:1600px;height:900px;min-height:0}.shot{overflow:hidden}
+@media(max-width:980px){main{padding:20px 16px}h1{font-size:32px}#stage{display:flex;flex-direction:column;align-items:stretch;gap:14px}#mid{order:-1;gap:14px;max-width:560px;width:100%;margin:auto}#lines{display:none}#top{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.box{transition:none}}
+</style>
+</head>
+<body>
+<svg id="sky" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5c1f10"/><stop offset="1" stop-color="#d0622c"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#g)"/><circle cx="1330" cy="150" r="46" fill="#e79a68" opacity=".55"/>
+<path d="M0 610 L150 560 L240 575 L330 470 L480 455 L560 540 L760 600 L900 570 L1030 480 L1190 470 L1270 560 L1430 530 L1600 590 V900 H0Z" fill="#a84a22"/>
+<path d="M0 720 Q220 640 420 690 T860 700 T1260 670 T1600 710 V900 H0Z" fill="#7d3217"/>
+<path d="M0 820 Q300 750 640 800 T1200 790 T1600 800 V900 H0Z" fill="#54200f"/>
+</svg>
+<main>
+<header><h1 id="h">Controls</h1><p id="sub"></p></header>
+<nav id="nav" aria-label="Situation"></nav>
+<div id="stage"><div class="col" id="left"></div><div id="mid"><div id="top"></div>
+<svg id="pad" viewBox="0 0 800 560" role="img" aria-label="Xbox One controller">
+<defs>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7f4f0"/><stop offset="1" stop-color="#cfc7bf"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4b4643"/><stop offset="1" stop-color="#1c1918"/></linearGradient>
+</defs>
+<ellipse cx="400" cy="528" rx="330" ry="20" fill="#2a1009" opacity=".45"/>
+<g data-b="LT"><path id="t" d="M172 92 C172 42 196 14 232 12 C262 12 276 34 280 78 Z" fill="url(#dark)"/><path class="lit" d="M172 92 C172 42 196 14 232 12 C262 12 276 34 280 78 Z" fill="#ffc21a"/><text x="228" y="60">LT</text></g>
+<g data-b="RT"><path d="M628 92 C628 42 604 14 568 12 C538 12 524 34 520 78 Z" fill="url(#dark)"/><path class="lit" d="M628 92 C628 42 604 14 568 12 C538 12 524 34 520 78 Z" fill="#ffc21a"/><text x="572" y="60">RT</text></g>
+<g data-b="LB"><path d="M150 134 C160 100 200 80 330 78 L338 112 Z" fill="#8d8681"/><path class="lit" d="M150 134 C160 100 200 80 330 78 L338 112 Z" fill="#ffc21a"/><text x="232" y="106">LB</text></g>
+<g data-b="RB"><path d="M650 134 C640 100 600 80 470 78 L462 112 Z" fill="#8d8681"/><path class="lit" d="M650 134 C640 100 600 80 470 78 L462 112 Z" fill="#ffc21a"/><text x="568" y="106">RB</text></g>
+<path d="M330 84 H470 L500 108 H300Z" fill="#3a3533"/>
+<path d="M262 108 C214 108 178 114 156 142 C112 202 66 336 58 436 C54 506 92 536 134 524 C182 510 206 446 246 414 C266 398 290 394 314 394 H486 C510 394 534 398 554 414 C594 446 618 510 666 524 C708 536 746 506 742 436 C734 336 688 202 644 142 C622 114 586 108 538 108 Z" fill="url(#body)"/>
+<path d="M58 436 C54 506 92 536 134 524 C182 510 206 446 246 414 C200 430 170 486 126 492 C92 496 66 478 58 436Z M742 436 C746 506 708 536 666 524 C618 510 594 446 554 414 C600 430 630 486 674 492 C708 496 734 478 742 436Z" fill="#a79d95"/>
+<path d="M262 108 C214 108 178 114 156 142 C196 124 230 122 262 122 H538 C570 122 604 124 644 142 C622 114 586 108 538 108Z" fill="#fff"/>
+<circle cx="400" cy="150" r="25" fill="url(#dark)"/><circle cx="400" cy="150" r="18" fill="none" stroke="#f7f4f0" stroke-width="3"/>
+<g data-b="VIEW"><circle cx="352" cy="205" r="15" fill="url(#dark)"/><circle class="lit" cx="352" cy="205" r="16" fill="#ffc21a"/><path d="M345 200h9v7h-9z M349 203h9v7h-9z" fill="none" stroke="#fff" stroke-width="1.8" class="ic"/></g>
+<g data-b="MENU"><circle cx="448" cy="205" r="15" fill="url(#dark)"/><circle class="lit" cx="448" cy="205" r="16" fill="#ffc21a"/><path d="M441 200h14M441 205h14M441 210h14" stroke="#fff" stroke-width="2" class="ic"/></g>
+<g data-b="LS"><circle cx="232" cy="205" r="54" fill="#b9b0a8"/><circle cx="232" cy="205" r="45" fill="url(#dark)"/><circle class="lit" cx="232" cy="205" r="45" fill="#ffc21a"/><circle cx="232" cy="203" r="31" fill="#2b2726"/><text x="232" y="211">LS</text></g>
+<g data-b="RS"><circle cx="490" cy="312" r="54" fill="#b9b0a8"/><circle cx="490" cy="312" r="45" fill="url(#dark)"/><circle class="lit" cx="490" cy="312" r="45" fill="#ffc21a"/><circle cx="490" cy="310" r="31" fill="#2b2726"/><text x="490" y="318">RS</text></g>
+<circle cx="312" cy="312" r="56" fill="#b9b0a8"/>
+<path d="M296 262h32v34h34v32h-34v34h-32v-34h-34v-32h34z" fill="url(#dark)" stroke="#1c1918" stroke-width="3" stroke-linejoin="round"/>
+<g data-b="U"><path d="M296 262h32v34l-16 14l-16-14z" fill="#0000"/><path class="lit" d="M296 262h32v34l-16 14l-16-14z" fill="#ffc21a"/><path d="M312 271l8 11h-16z" class="ar"/></g>
+<g data-b="D"><path d="M296 362h32v-34l-16-14l-16 14z" fill="#0000"/><path class="lit" d="M296 362h32v-34l-16-14l-16 14z" fill="#ffc21a"/><path d="M312 353l8-11h-16z" class="ar"/></g>
+<g data-b="L"><path d="M262 296v32h34l14-16l-14-16z" fill="#0000"/><path class="lit" d="M262 296v32h34l14-16l-14-16z" fill="#ffc21a"/><path d="M271 312l11-8v16z" class="ar"/></g>
+<g data-b="R"><path d="M362 296v32h-34l-14-16l14-16z" fill="#0000"/><path class="lit" d="M362 296v32h-34l-14-16l14-16z" fill="#ffc21a"/><path d="M353 312l-11-8v16z" class="ar"/></g>
+<g id="face"></g>
+</svg></div><div class="col" id="right"></div>
+<svg id="lines" aria-hidden="true"></svg></div>
+<footer>RFG Splitscreen Coop mod. Only what the mod adds is shown. "Mason" is player 1, "Mason #2" is player 2.</footer>
+</main>
+<style>#pad text{font:700 22px Bahnschrift,"DIN Alternate","Segoe UI",sans-serif;fill:#fff;text-anchor:middle;pointer-events:none}#pad .use:is([data-b=LT],[data-b=RT],[data-b=LB],[data-b=RB]) text{fill:#2a1009}#pad .ar{fill:#fff}#pad .use .ar{fill:#2a1009}#pad .use .ic{stroke:#2a1009}</style>
+<script>
+{
+// Rows: [box, keys, action]. Keys: button names, and words ("hold", "twice", "+"). LS! / RS! = press the stick.
+const SCENES = [
+['On foot', 'For both players, unless it says otherwise', [
+ ['A','A','Join the game (controller 2)'],
+ ['Y','hold Y','Revive a downed ally'],['Y','Y + U','Photo mode'],['Y','Y + D','Build mode (Mason #2: turn it on in the co-op menu)'],
+ ['B','B + U','Co-op menu'],['B','B + D','Weapons, backpacks, ultimates, garage'],['B','B + R','Change character'],
+ ['PAD','U twice','Ping what you look at'],['PAD','D twice','Winch: hook what you aim at'],['PAD','L','Swap shoulder (Mason #2)'],
+ ['PAD','hold D','Ultimate I'],['PAD','hold R','Ultimate II'],['PAD','hold U','Ultimate III'],
+ ['VIEW','hold VIEW','Too far away: back to Mason (Mason #2)']]],
+['Winch and flyers', 'The cable on foot and at the wheel, and how to fly the EDF flyer and bomber', [
+ ['PAD','D twice','On foot: hook what you aim at, then the other end'],['PAD','hold D','At the wheel: wind the cable in'],['PAD','hold U','At the wheel: let the cable out'],['PAD','D twice','At the wheel: let go'],
+ ['LS','LS','Flyer: move'],['RS','RS','Flyer: turn'],['LT','LT','Flyer: down'],['RT','RT','Flyer: up']]],
+['Gravity gun', 'Wear it from the weapons menu. The host allows it first in the co-op menu, Banned weapons', [
+ ['LB','LB','Grab what you aim at, or drop it'],['LT','LT + LB','Hold both: pull in everything around'],['LT','LT + PAD','Tilt what you hold'],
+ ['RT','RT','Throw (hold it for more power)'],
+ ['PAD','U D','Farther / nearer'],['PAD','L R','Turn what you hold']]],
+['Piloted ultimates', 'Gunship, guided missile, kamikaze drone, satellite strike', [
+ ['LS','LS','Gunship: aim'],['LS','LS','Missile: steer'],['LS','LS','Drone: fly'],['LS','LS','Satellite: move'],
+ ['LT','LT','Gunship: zoom'],['LT','LT','Missile: slower'],['LT','LT','Drone: down'],
+ ['RT','RT','Gunship, satellite: fire'],['RT','RT','Missile: faster'],['RT','RT','Drone: up'],
+ ['RB','RB','Drone: boost'],['Y','Y','Gunship: next gun'],['X','X','Gunship: flares'],['B','B','Gunship, satellite: leave'],['A','A','Missile, drone: detonate'],
+ ['RS','RS','Drone: look'],['RS','RS','Satellite: turn']]],
+['Build mode', 'With a prop in hand', [
+ ['LT','LT RT','Turn'],['LB','LB RB','Lower / raise'],['LS','LS!','Select props, or copy a wall'],
+ ['PAD','U D','Farther / nearer'],['PAD','L R','Other prop'],
+ ['VIEW','VIEW','Free camera'],['MENU','MENU','Snap: off, grid, magnet'],
+ ['Y','Y','Turn, tilt or roll'],['Y','Y + L R','Other category'],['Y','Y + LB RB','Turn by steps'],['Y','Y + U','Plans and saves'],['Y','Y + X','Save now'],['Y','Y + B','Undo a delete'],
+ ['X','X','Fixed or loose'],['B','B','Done'],['A','A','Place it'],['RS','RS!','Reset']]],
+['Build mode, selecting', 'After a press on the left stick', [
+ ['LB','LB','Add all that touches it'],['PAD','U','Copy'],['PAD','D','Repair'],['PAD','L R','Undo / redo a delete'],
+ ['VIEW','VIEW','Free camera'],['MENU','MENU','Copy a wall of a building'],
+ ['RB','RB','Add it, or take it out'],['Y','Y + D','Done'],['X','X','Delete'],['B','B','Choose none, or back to placing'],['A','A','Move']]],
+['Photo mode', 'Y + D-pad up, or P on the keyboard', [
+ ['LS','LS','Move'],['LT','LT','Down'],['LB','LB RB','Tilt (both: level)'],['PAD','U D','Zoom'],['PAD','L R','Speed'],
+ ['VIEW','VIEW','Frame'],['RT','RT','Up'],['Y','Y','Take the photo'],['X','X','Hide the panel'],['B','B','Leave'],['A','A','Pause / resume'],['RS','RS','Look']]],
+['Menus', 'Co-op menu, weapons menu and character choice', [
+ ['LT','LT RT','Co-op menu: other tab'],['LB','LB RB','Weapons menu: other tab'],['PAD','PAD','Move'],['PAD','D','Character choice: outfits and clothes'],
+ ['X','X','Sets tab: save your gear'],['B','B','Back, close'],['A','A','Choose, buy, equip']]]
+];
+const COL = {A:'#4fa83d', B:'#d63b30', X:'#2f7fd6', Y:'#e2ae12'};
+// Where each line ends, on the button's edge; X's goes under A first.
+const AT = {LT:[182,52],LB:[172,112],LS:[187,205],PAD:[256,312],RT:[618,52],RB:[628,112],Y:[614,152],X:[545,230,545,290],B:[660,205],A:[611,264],RS:[533,326],VIEW:[352,189],MENU:[448,189]};
+const LEFT = ['LT','LB','LS','PAD'], RIGHT = ['RT','RB','Y','B','A','X','RS'], TOP = ['VIEW','MENU'];
+const $ = id => document.getElementById(id);
+$('face').innerHTML = [['Y',590,160],['X',545,205],['B',635,205],['A',590,250]].map(([n,x,y]) =>
+ `<g data-b="${n}"><circle cx="${x}" cy="${y}" r="25" fill="#2b2726"/><circle class="lit" cx="${x}" cy="${y}" r="25" fill="${COL[n]}" stroke="#ffc21a" stroke-width="5"/><text x="${x}" y="${y+8}">${n}</text></g>`).join('');
+const svg = (w, s) => `<svg width="${w}" height="30" viewBox="0 0 ${w} 30">${s}</svg>`;
+const txt = (x, s, f = '#fff', z = 16) => `<text x="${x}" y="${15 + z * .36}" text-anchor="middle" font-size="${z}" font-weight="700" fill="${f}">${s}</text>`;
+const cross = on => { // the D-pad, with the directions to press
+  const p = {U:'M10 2h10v9l-5 4l-5-4z', D:'M10 28h10v-9l-5-4l-5 4z', L:'M2 10v10h9l4-5l-4-5z', R:'M28 10v10h-9l-4-5l4-5z'};
+  return svg(30, '<path d="M10 2h10v8h8v10h-8v8h-10v-8h-8v-10h8z" fill="#8d6a5a"/>' + [...on].map(d => `<path d="${p[d]}" fill="#ffc21a"/>`).join(''));
+};
+const glyph = k => {
+  if (COL[k]) return svg(30, `<circle cx="15" cy="15" r="13.5" fill="${COL[k]}"/>` + txt(15, k, '#fff', 18));
+  if ('UDLR'.includes(k)) return cross(k);
+  if (k === 'PAD') return cross('UDLR');
+  if (/^[LR]S!?$/.test(k)) return svg(30, `<circle cx="15" cy="15" r="13" fill="#2b2726" stroke="#f7f4f0" stroke-width="2.5"/>` + txt(15, k.slice(0, 2), '#fff', 13)) + (k[2] ? '<i>press</i>' : '');
+  if (/^[LR][TB]$/.test(k)) return svg(38, `<rect x="1" y="4" width="36" height="22" rx="${k[1] === 'T' ? 9 : 4}" fill="#f7f4f0"/>` + txt(19, k, '#2a1009', 15));
+  if (k === 'VIEW') return svg(30, '<circle cx="15" cy="15" r="13.5" fill="#f7f4f0"/><path d="M8 9h9v7H8zM13 14h9v7h-9z" fill="#f7f4f0" stroke="#2a1009" stroke-width="2"/>');
+  if (k === 'MENU') return svg(30, '<circle cx="15" cy="15" r="13.5" fill="#f7f4f0"/><path d="M8 10h14M8 15h14M8 20h14" stroke="#2a1009" stroke-width="2.4"/>');
+  return `<i>${k}</i>`;
+};
+const buttons = keys => keys.split(' ').flatMap(k => k === 'PAD' ? [...'UDLR'] : [k.replace('!', '')]);
+let cur = 0, hot = null;
+const boxOf = b => 'UDLR'.includes(b) ? 'PAD' : b;
+function light() { // the buttons in use, and the ones of the box under the pointer
+  const rows = SCENES[cur][2], of = r => r.flatMap(x => buttons(x[1]));
+  const use = new Set(of(rows)), now = new Set(hot ? of(rows.filter(r => r[0] === hot)) : []);
+  for (const g of document.querySelectorAll('#pad [data-b]')) {
+    g.classList.toggle('use', hot ? now.has(g.dataset.b) : use.has(g.dataset.b));
+    g.classList.toggle('now', now.has(g.dataset.b));
+  }
+  $('stage').classList.toggle('dim', !!hot);
+  for (const b of document.querySelectorAll('.box')) b.classList.toggle('on', b.dataset.box === hot);
+  for (const l of $('lines').children) l.classList.toggle('off', !!hot && l.dataset.box !== hot);
+}
+function wires() {
+  const s = $('stage').getBoundingClientRect(), p = $('pad').getBoundingClientRect(), k = p.width / 800;
+  $('lines').innerHTML = [...document.querySelectorAll('.box')].map(b => {
+    const n = b.dataset.box, r = b.getBoundingClientRect(), x = p.left - s.left + AT[n][0] * k, y = p.top - s.top + AT[n][1] * k;
+    const top = TOP.includes(n), left = LEFT.includes(n);
+    const x0 = (top ? r.left + r.width / 2 : left ? r.right : r.left) - s.left, y0 = (top ? r.bottom : r.top + r.height / 2) - s.top;
+    const d = top ? `M${x0} ${y0} L${x} ${y0 + 24} V${y}` : `M${x0} ${y0} H${x0 + (left ? 18 : -18)} L${AT[n][2] ? `${p.left - s.left + AT[n][2] * k} ${p.top - s.top + AT[n][3] * k} L` : ''}${x} ${y}`;
+    return `<path class="under" data-box="${n}" d="${d}"/><path data-box="${n}" d="${d}"/><circle data-box="${n}" cx="${x}" cy="${y}" r="6"/>`;
+  }).join('');
+  light();
+}
+function show(i) {
+  cur = i; hot = null;
+  const [name, sub, rows] = SCENES[i];
+  $('h').textContent = 'Co-op controls: ' + name[0].toLowerCase() + name.slice(1); $('sub').textContent = sub;
+  const box = n => {
+    const r = rows.filter(x => x[0] === n);
+    return r.length ? `<div class="box" tabindex="0" data-box="${n}">` + r.map(x => `<div><span class="k">${x[1].split(' ').map(glyph).join('')}</span><span class="t">${x[2]}</span></div>`).join('') + '</div>' : '';
+  };
+  $('left').innerHTML = LEFT.map(box).join(''); $('right').innerHTML = RIGHT.map(box).join(''); $('top').innerHTML = TOP.map(box).join('');
+  [...$('nav').children].forEach((b, j) => b.setAttribute('aria-pressed', j === i));
+  wires();
+}
+$('nav').innerHTML = SCENES.map((s, i) => `<button id="tab${i}" type="button">${s[0]}</button>`).join('');
+$('nav').onclick = e => { const b = e.target.closest('button'); if (b) show(+b.id.slice(3)); };
+const point = e => {
+  const t = e.target.closest('[data-box],[data-b]'), n = t && (t.dataset.box || boxOf(t.dataset.b));
+  const h = n && SCENES[cur][2].some(r => r[0] === n) ? n : null;
+  if (h !== hot) { hot = h; light(); }
+};
+$('stage').addEventListener('pointerover', point); $('stage').addEventListener('focusin', point);
+$('stage').addEventListener('pointerleave', () => { hot = null; light(); });
+new ResizeObserver(wires).observe($('stage'));
+const shot = /^#shot(\d)$/.exec(location.hash); // the pictures are made from these addresses
+if (shot) document.body.classList.add('shot');
+show(shot ? +shot[1] : 0);
+}
+</script>
+</body>
+</html>
