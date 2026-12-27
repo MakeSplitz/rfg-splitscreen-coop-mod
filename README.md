@@ -111,7 +111,9 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Controls
 
-![Controller, on foot](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-1-on-foot.png)
+[![Controller, on foot](https://raw.githubusercontent.com/MakeSplitz/rfg-splitscreen-coop-mod/main/images/controls-1-on-foot.png)](https://makesplitz.github.io/rfg-splitscreen-coop-mod/controls.html)
+
+**[Interactive version](https://makesplitz.github.io/rfg-splitscreen-coop-mod/controls.html)**: pick a situation, point at a button.
 
 <details>
 <summary><b>More: winch, flyers, gravity gun, ultimates, build mode, photo mode, menus</b></summary>
