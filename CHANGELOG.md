@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.16-beta (2026-12-29)
+
+### Added
+
+- Mix: make your own character. Take the head, hair, team and voice of one and the body of another, then choose what they wear and the colour of each part, of the hair, the eyes and the skin. Heights of the head, hair and masks can be adjusted by hand. Press Y in the character menu; each player has a mix and saved presets of their own, with a photo.
+- Mix: 13 new hairstyles made for the mod, from long hair and braids to a mohawk, dreads or an afro.
+- Mix: 3 new outfits made for the mod: Ghost, Vanguard and Commander.
+- Mix: body shape. A female figure for any body, and the size of each part of the body.
+- Garage: customise a vehicle. On foot next to it, press B + D-pad left. A free camera turns around it, and each vehicle model keeps its design.
+- Garage, paint and parts: a colour for each part, tinted windows, the colour of the head, tail and brake lights, and parts to take off.
+- Garage, tuning: engine, top speed, brakes, tire grip and armor in three levels, paid with your salvage.
+- Garage, stickers: 38 stickers, up to 8 on a vehicle, placed anywhere on the bodywork or the glass, in any colour. X copies one already placed. You can add your own pictures (PNG) in Reconstructor\Plugins\Stickers.
+- Garage, wheels: 8 new designs and 15 wheels of the game's other vehicles, with their size and the ride height.
+- Garage, props: up to 6 objects of the game hung on the vehicle.
+- Garage, weapons: up to 4 weapons on the vehicle, out of 8 kinds (machine guns, rocket launchers, gauss cannon, harpoon gun, missile pod, grinder). They stay as you placed them and shoot straight ahead: the driver holds A.
+- Garage, nitro: one to three bottles at the back. Hold B at the wheel (Left Shift on the keyboard).
+- Garage, saved vehicles: 12 places, each with its photo.
+- Two weapons to carry, in the weapons menu of both players: the turrets' machine gun and the EDF rocket launcher.
+- General Roth's field uniform and the Voice of Mars in black armor.
+- A HUD icon for every sledgehammer.
+
+### Changed
+
+- Full screen turns on by itself when Mason #2 joins.
+- The Satellite strike reaches 250 m. More voice lines when an ultimate is fired.
+- Repair (F4) makes the vehicle look new too: body, glass, lights and turrets.
+
+### Fixed
+
+- Glares of lights and of the sun no longer show through walls, nor blink when the players are apart.
+- The two views no longer blink when both cameras are very close.
+- Mason #2 no longer seems to shrink when he runs, nor do the EDF elite and heavy when they stop.
+
 ## 0.15-beta (2026-12-27)
 
 ### Added

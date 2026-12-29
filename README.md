@@ -6,21 +6,20 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 | File | For |
 |---|---|
-| `RFG-Splitscreen-Coop-Installer-v0.15-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
-| `RFG-Splitscreen-Coop-v0.15-beta.zip` | Installing by hand |
+| `RFG-Splitscreen-Coop-Installer-v0.16-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.16-beta.zip` | Installing by hand |
 
 You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
-## New in v0.15-beta
+## New in v0.16-beta
 
-- **Six new ultimates**: Guided missile and Gunship (EDF), Kamikaze drone and Hacked satellite (Red Faction), Meteor shower (Marauders), Bubble shield (everyone).
-- **Winch**: a cable between two vehicles, or a vehicle and a loose object. Hook a building and tear the wall off.
-- **Gravity gun**: pull, throw and turn debris, vehicles and soldiers. The host allows it in the menu. And the EDF's **singularity bomb** in the armory.
-- **Garage**: 42 vehicles to buy with your salvage and have delivered by your ultimates.
-- **Ping** an enemy, a vehicle or a place for the other player.
-- **Split layout**: side by side or top / bottom on any screen, 16:9 included, and an **icons only** weapon display.
-- **Character choice**: one card per character, with his outfits and what he wears (hat, helmet, hair...) on D-pad down, and a picture for everyone.
-- Vehicle spawner with pictures, by faction and type.
+- **Mix**: make your own character. Head, hair, voice and body from different ones, what they wear, colours, body shape, plus **13 hairstyles and 3 outfits** made for the mod.
+- **Vehicle customisation**: paint by part, tinted windows, light colours, 38 stickers, wheels, objects, tuning in three levels, and photos of the vehicles you save.
+- **Weapons on your vehicle**: up to 4, out of 8 kinds. The driver shoots.
+- **Nitro**: one to three bottles.
+- **Machine gun and EDF rocket launcher** to carry by hand.
+- **Repair** makes the vehicle look new, dents and glass included.
+- Fixed: lights shining through walls, and the views blinking when both players are close.
 
 *Full list: [CHANGELOG.md](https://github.com/MakeSplitz/rfg-splitscreen-coop-mod/blob/main/CHANGELOG.md).*
 
@@ -31,6 +30,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - A real second player (**Mason #2**), not an AI puppet: walks, sprints, jumps, crouches, aims with his own camera, shoots, melees, uses the sledgehammer.
 - Join from controller 2: press **Ⓐ**, pick a faction, then a character. Leave and rejoin at any time.
 - **100+ playable characters**: Alec Mason, campaign heroes and villains, EDF, Marauders, civilians, multiplayer and DLC characters, with their outfits. Choose what they wear: hat, helmet, hair, armband. Change character live.
+- **Mix**: your own character, from the head, hair, voice and body of different ones, with colours for each part, body shape, new hairstyles and outfits. Each player saves their own.
 - Health by character, **revive** a downed ally, team wipe only when both fall.
 - Each player keeps his own weapons, backpacks and sledgehammer.
 
@@ -76,12 +76,13 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - **Fly** the EDF flyer and the bomber (both players).
 - **Vehicle spawner** in the co-op menu: every vehicle of the game by faction and type, for either player.
 - **Garage**: buy vehicles with your salvage, and your ultimates deliver them.
+- **Customise your vehicle**: paint, parts, windows, lights, stickers (yours too), wheels, objects, tuning, nitro, and up to 4 weapons that the driver fires. Save it with a photo.
 - **Winch**: tow vehicles and objects, wind the cable in, tear walls off buildings.
-- **Repair** the players' vehicles from the menu.
+- **Repair** the players' vehicles from the menu: they look new again.
 
 ### Weapons menu
 
-- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, grenades, singularity bomb, sledgehammer choice.
+- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, grenades, singularity bomb, hand-held machine gun and EDF rocket launcher, sledgehammer choice.
 - **Gravity gun** (banned until the host allows it): pull, throw and turn debris, vehicles and soldiers.
 - Host option: **ban weapons** for both players.
 
@@ -143,6 +144,9 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - **✚▲ twice**  —  Ping
 - **✚▼ twice**  —  Winch: hook, then hook the other end. At the wheel, hold ✚▼ / ✚▲ to wind in / let out
 - **LB**, then **RT**  —  Gravity gun: pull, then throw
+- **Ⓑ + ✚◀**  —  Customise the vehicle next to you
+- **Hold Ⓑ** at the wheel  or  `Left Shift`  —  Nitro
+- **Hold Ⓐ** at the wheel  —  Fire the vehicle's own weapons
 - **Hold Ⓨ**  or  `E`  —  Revive
 - **Ⓨ + ✚▼**  —  Build mode (turned on in the menu for Mason #2)
 - `F1`  —  Advanced tools
@@ -157,12 +161,12 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.15-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.16-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.15-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.16-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -213,24 +217,37 @@ I make this mod alone, so I have **never been able to test it with two people re
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
 <details>
-<summary><b>Full changelog of 0.15-beta</b></summary>
+<summary><b>Full changelog of 0.16-beta</b></summary>
 
 ### Added
 
-- Split layout, in F4 > Options: side by side or top / bottom on any screen, saved. Auto stays top / bottom on 16:9 and 21:9. Side by side on those, both views are wider so the tall halves show enough.
-- Weapon display, in F4 > Options: with names as before, or icons only, laid out as the pad's buttons and in their colours. Auto uses the icons when a half is narrow.
-- Character choice: the same character's outfits are one card now. D-pad down goes to his outfits, then to what he wears (hat, helmet, hair, armband...): none, random or one of them. 60 new pictures, so everyone shows as they are, the campaign's soldiers included.
-- Winch: a cable between two vehicles, or a vehicle and a loose object. On foot, D-pad down twice hooks what you aim at, twice again hooks the other end, or get in a vehicle to hook it to yours. At the wheel, hold D-pad down to wind it in, up to let it out, down twice to let it go. Hook a building and pull: the piece of wall around the hook comes off and stays on the cable, a bigger one for a heavier vehicle. It snaps if you pull too hard.
-- F4 vehicles page: pictures, labels down the side by faction and by type with their colours (LB / RB, LT / RT). A new icon for Vehicle delivery, with the car of your garage in the menu.
-- Garage, a tab of the weapons menu: 42 vehicles with their pictures. Buy one with your salvage, once, then choose it: Vehicle delivery (level 2) brings that car, Heavy armour (level 3) that tank or walker, parked behind you. Without a choice they work as before.
-- Ping: D-pad up twice marks the enemy, vehicle or place you look at, in both views, with its distance, for 14 s. It follows what moves and shows through walls; out of view, an arrow points to it. Also from a drone or a satellite. Rivals do not see yours.
-- Gravity gun, with the backpacks in the armory: LB (short press) pulls in the loose thing you aim at (debris, props, items, vehicles). RT throws it (the longer you hold it, the harder), LB lets it go, D-pad up / down holds it farther or nearer, left / right turns it, LT + D-pad tilts it. It takes soldiers too, alive or dead: they are hurt when thrown into a wall, and whoever a thrown thing hits counts as your hit. LT with LB held pulls in everything loose around in a whirl, RT throws it all. It is banned at first: the host allows it in F4 > Options > Banned weapons.
-- Singularity bomb in the weapons menu (2000 salvage): the EDF's mine that pulls everything in before it blows.
-- Red Faction ultimate, level 2: Kamikaze drone. You fly a home-made drone for 30 s, in and out of buildings, and blow it with A (RB: faster, for twice the battery). Shot, it falls and blows where it lands. The camera stays to show the blast.
-- Ultimate for all sides, level 2: Bubble shield. A generator in front of you holds a dome for 15 s, with a hum that climbs until it burns out. Bullets, projectiles, blasts and debris stop at it, from both sides; people walk through.
-- Marauder ultimate, level 3: Meteor shower. Burning rocks fall for 16 s on the place you look at, up to 90 m away, and a huge one ends it.
-- EDF ultimate, level 3: Gunship. The EDF bomber circles the place you look at for 45 s and you man its guns: 25 mm, 40 mm and 105 mm (Y), LT zooms. The other Mason sees its health and can shoot it down (3 rockets, 100 salvage); the rocket launcher locks on it up to 350 m away. A missile warning sounds in the bomber, and X throws one of its 3 salvos of flares: no lock for 6 s, and rockets on their way lose it.
-- EDF ultimate, level 2: Guided missile. You steer it from its nose camera for 16 s at most: RT speeds it up and LT slows it down, A blows it. The others see it fly by. The picture goes 170 m away from you, it blows at 230 m.
-- Red Faction ultimate, level 3: Hacked satellite. The EDF's satellite strike with a stolen display, for 20 s instead of 40.
+- Mix: make your own character. Take the head, hair, team and voice of one and the body of another, then choose what they wear and the colour of each part, of the hair, the eyes and the skin. Heights of the head, hair and masks can be adjusted by hand. Press Y in the character menu; each player has a mix and saved presets of their own, with a photo.
+- Mix: 13 new hairstyles made for the mod, from long hair and braids to a mohawk, dreads or an afro.
+- Mix: 3 new outfits made for the mod: Ghost, Vanguard and Commander.
+- Mix: body shape. A female figure for any body, and the size of each part of the body.
+- Garage: customise a vehicle. On foot next to it, press B + D-pad left. A free camera turns around it, and each vehicle model keeps its design.
+- Garage, paint and parts: a colour for each part, tinted windows, the colour of the head, tail and brake lights, and parts to take off.
+- Garage, tuning: engine, top speed, brakes, tire grip and armor in three levels, paid with your salvage.
+- Garage, stickers: 38 stickers, up to 8 on a vehicle, placed anywhere on the bodywork or the glass, in any colour. X copies one already placed. You can add your own pictures (PNG) in Reconstructor\Plugins\Stickers.
+- Garage, wheels: 8 new designs and 15 wheels of the game's other vehicles, with their size and the ride height.
+- Garage, props: up to 6 objects of the game hung on the vehicle.
+- Garage, weapons: up to 4 weapons on the vehicle, out of 8 kinds (machine guns, rocket launchers, gauss cannon, harpoon gun, missile pod, grinder). They stay as you placed them and shoot straight ahead: the driver holds A.
+- Garage, nitro: one to three bottles at the back. Hold B at the wheel (Left Shift on the keyboard).
+- Garage, saved vehicles: 12 places, each with its photo.
+- Two weapons to carry, in the weapons menu of both players: the turrets' machine gun and the EDF rocket launcher.
+- General Roth's field uniform and the Voice of Mars in black armor.
+- A HUD icon for every sledgehammer.
+
+### Changed
+
+- Full screen turns on by itself when Mason #2 joins.
+- The Satellite strike reaches 250 m. More voice lines when an ultimate is fired.
+- Repair (F4) makes the vehicle look new too: body, glass, lights and turrets.
+
+### Fixed
+
+- Glares of lights and of the sun no longer show through walls, nor blink when the players are apart.
+- The two views no longer blink when both cameras are very close.
+- Mason #2 no longer seems to shrink when he runs, nor do the EDF elite and heavy when they stop.
 
 </details>
