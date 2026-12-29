@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.16.3-beta (2026-12-29)
+
+### Fixed
+
+- Enemies attack a player who plays Samanya, or a Mix with her head. They knew who it was but never fired.
+- The body of a car no longer turns plain grey for one image now and then (a fault of the original game, mostly seen with the two players far apart).
+
 ## 0.16.2-beta (2026-12-29)
 
 ### Added
