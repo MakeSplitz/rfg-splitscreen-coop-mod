@@ -85,13 +85,29 @@ const SCENES = [
 ['On foot', 'For both players, unless it says otherwise', [
  ['A','A','Join the game (controller 2)'],
  ['Y','hold Y','Revive a downed ally'],['Y','Y + U','Photo mode'],['Y','Y + D','Build mode (Mason #2: turn it on in the co-op menu)'],
- ['B','B + U','Co-op menu'],['B','B + D','Weapons, backpacks, ultimates, garage'],['B','B + R','Change character'],
+ ['B','B + U','Co-op menu'],['B','B + D','Weapons, backpacks, ultimates, buy vehicles'],['B','B + R','Change character, or make your own (Mix)'],['B','B + L','Garage: customise the vehicle next to you'],
  ['PAD','U twice','Ping what you look at'],['PAD','D twice','Winch: hook what you aim at'],['PAD','L','Swap shoulder (Mason #2)'],
  ['PAD','hold D','Ultimate I'],['PAD','hold R','Ultimate II'],['PAD','hold U','Ultimate III'],
  ['VIEW','hold VIEW','Too far away: back to Mason (Mason #2)']]],
-['Winch and flyers', 'The cable on foot and at the wheel, and how to fly the EDF flyer and bomber', [
+['At the wheel', 'What you add in the garage, the winch, and how to fly the EDF flyer and bomber', [
+ ['B','hold B','Nitro (needs bottles from the garage)'],['A','hold A','Fire the weapons put on it in the garage'],
  ['PAD','D twice','On foot: hook what you aim at, then the other end'],['PAD','hold D','At the wheel: wind the cable in'],['PAD','hold U','At the wheel: let the cable out'],['PAD','D twice','At the wheel: let go'],
  ['LS','LS','Flyer: move'],['RS','RS','Flyer: turn'],['LT','LT','Flyer: down'],['RT','RT','Flyer: up']]],
+['Garage', 'On foot next to a vehicle: B + D-pad left', [
+ ['LT','LT RT','Other tab'],['LB','LB RB','Stickers, props, weapons: other side'],
+ ['PAD','U D','Other line'],['PAD','L R','Change the part or the colour'],['PAD','R','Stickers: copy this one'],
+ ['LS','LS','Stickers tab and the next ones: fly'],
+ ['Y','Y','Pay'],['X','X','Paint: random colours'],['X','X','Stickers, props, weapons: remove'],['X','X','Saved: save over it'],
+ ['B','B','Back'],['A','A','Choose, move, take'],['RS','RS','Turn around it, closer (or look)'],['RS','RS!','Camera speed']]],
+['Garage, placing', 'A sticker, a prop or a weapon in hand', [
+ ['LT','LT RT','Camera down / up'],['LB','LB RB','Turn it'],['LS','LS','Fly the camera'],
+ ['PAD','PAD','Sticker: size'],['PAD','PAD','Prop, weapon: in / out'],
+ ['Y','Y','Prop, weapon: through the bodywork, or on it'],['X','X','Prop, weapon: turn, tilt or roll'],['X','X','Sticker: on the glass, or under it'],
+ ['B','B','Cancel'],['A','A','Fix it there'],['RS','RS','Look'],['RS','RS!','Camera speed']]],
+['Mix', 'Your own character: B + D-pad right, then Y', [
+ ['LB','LB RB','Parts / colours'],['LB','LB RB','Palette: hue'],['LS','LS','Palette: shade'],
+ ['PAD','U D','Other line'],['PAD','L R','Change it'],
+ ['Y','Y','Keep this mix here'],['X','X','Random'],['B','B','Back, cancel'],['A','A','Open the list, take'],['RS','RS','Turn, closer']]],
 ['Gravity gun', 'Wear it from the weapons menu. The host allows it first in the co-op menu, Banned weapons', [
  ['LB','LB','Grab what you aim at, or drop it'],['LT','LT + LB','Hold both: pull in everything around'],['LT','LT + PAD','Tilt what you hold'],
  ['RT','RT','Throw (hold it for more power)'],
@@ -100,7 +116,7 @@ const SCENES = [
  ['LS','LS','Gunship: aim'],['LS','LS','Missile: steer'],['LS','LS','Drone: fly'],['LS','LS','Satellite: move'],
  ['LT','LT','Gunship: zoom'],['LT','LT','Missile: slower'],['LT','LT','Drone: down'],
  ['RT','RT','Gunship, satellite: fire'],['RT','RT','Missile: faster'],['RT','RT','Drone: up'],
- ['RB','RB','Drone: boost'],['Y','Y','Gunship: next gun'],['X','X','Gunship: flares'],['B','B','Gunship, satellite: leave'],['A','A','Missile, drone: detonate'],
+ ['RB','RB','Drone: boost'],['LB','LB RB','Gunship: other gun'],['Y','Y','Gunship: next gun'],['X','X','Gunship: flares'],['B','B','Gunship, satellite: leave'],['A','A','Missile, drone: detonate'],
  ['RS','RS','Drone: look'],['RS','RS','Satellite: turn']]],
 ['Build mode', 'With a prop in hand', [
  ['LT','LT RT','Turn'],['LB','LB RB','Lower / raise'],['LS','LS!','Select props, or copy a wall'],
@@ -114,9 +130,9 @@ const SCENES = [
  ['RB','RB','Add it, or take it out'],['Y','Y + D','Done'],['X','X','Delete'],['B','B','Choose none, or back to placing'],['A','A','Move']]],
 ['Photo mode', 'Y + D-pad up, or P on the keyboard', [
  ['LS','LS','Move'],['LT','LT','Down'],['LB','LB RB','Tilt (both: level)'],['PAD','U D','Zoom'],['PAD','L R','Speed'],
- ['VIEW','VIEW','Frame'],['RT','RT','Up'],['Y','Y','Take the photo'],['X','X','Hide the panel'],['B','B','Leave'],['A','A','Pause / resume'],['RS','RS','Look']]],
+ ['VIEW','VIEW','Frame'],['MENU','MENU','Thumbnail frame: the other Mason'],['RT','RT','Up'],['Y','Y','Take the photo'],['X','X','Hide the panel'],['B','B','Leave'],['A','A','Pause / resume'],['RS','RS','Look']]],
 ['Menus', 'Co-op menu, weapons menu and character choice', [
- ['LT','LT RT','Co-op menu: other tab'],['LB','LB RB','Weapons menu: other tab'],['PAD','PAD','Move'],['PAD','D','Character choice: outfits and clothes'],
+ ['LT','LT RT','Co-op menu: other tab'],['LB','LB RB','Weapons menu: other tab'],['PAD','PAD','Move'],['PAD','D','Character choice: outfits and clothes'],['Y','Y','Character choice: Mix, your own character'],
  ['X','X','Sets tab: save your gear'],['B','B','Back, close'],['A','A','Choose, buy, equip']]]
 ];
 const COL = {A:'#4fa83d', B:'#d63b30', X:'#2f7fd6', Y:'#e2ae12'};
@@ -189,7 +205,7 @@ const point = e => {
 $('stage').addEventListener('pointerover', point); $('stage').addEventListener('focusin', point);
 $('stage').addEventListener('pointerleave', () => { hot = null; light(); });
 new ResizeObserver(wires).observe($('stage'));
-const shot = /^#shot(\d)$/.exec(location.hash); // the pictures are made from these addresses
+const shot = /^#shot(\d+)$/.exec(location.hash); // the pictures are made from these addresses
 if (shot) document.body.classList.add('shot');
 show(shot ? +shot[1] : 0);
 }
