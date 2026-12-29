@@ -6,12 +6,12 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 | File | For |
 |---|---|
-| `RFG-Splitscreen-Coop-Installer-v0.16.1-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
-| `RFG-Splitscreen-Coop-v0.16.1-beta.zip` | Installing by hand |
+| `RFG-Splitscreen-Coop-Installer-v0.16.2-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.16.2-beta.zip` | Installing by hand |
 
 You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
-## New in v0.16.1-beta
+## New in v0.16.2-beta
 
 - **Mix**: make your own character. Head, hair, voice and body from different ones, what they wear, colours, body shape, plus **13 hairstyles and 3 outfits** made for the mod.
 - **Vehicle customisation**: paint by part, tinted windows, light colours, 38 stickers, wheels, objects, tuning in three levels, and photos of the vehicles you save.
@@ -19,6 +19,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - **Nitro**: one to three bottles.
 - **Machine gun and EDF rocket launcher** to carry by hand.
 - **Repair** makes the vehicle look new, dents and glass included.
+- New in 0.16.2: **pictures of every prop** in build mode, in a row you go through with the D-pad.
 - Fixed in 0.16.1: satellite explosions that did not show in places, helmet lamps without the helmet. The gunship aims farther.
 - Fixed: lights shining through walls, and the views blinking when both players are close.
 
@@ -44,6 +45,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ### Build mode
 
+- **Choose a prop by its picture**, by category, in a row at the bottom of the screen.
 - Place props as either player: turn, tilt, raise, snap, loose or fixed, with a free camera, undo and redo.
 - **Copy a wall** of a real building by aiming at it, or put down **whole buildings** of the area.
 - **Magnet** and turning by steps, to line walls and floors up.
@@ -168,12 +170,12 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.16.1-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.16.2-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.16.1-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.16.2-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -224,7 +226,16 @@ I make this mod alone, so I have **never been able to test it with two people re
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
 <details>
-<summary><b>Full changelog of 0.16.1-beta</b></summary>
+<summary><b>Full changelog of 0.16.2-beta</b></summary>
+
+### Added
+
+- Build mode: a row of pictures of the props at the bottom of the screen, by category. The D-pad left / right changes the prop in your hands, hold it to go faster. Each player has their own.
+- Build mode: Y + A (End + click) shows a whole category at once.
+- Build mode: props the area has not loaded, in grey, are in the row too. A loads them.
+- F4 > Props: every prop has its picture, drawn from its 3D model.
+
+**0.16.1-beta**
 
 ### Changed
 

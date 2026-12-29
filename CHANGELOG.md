@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.16.2-beta (2026-12-29)
+
+### Added
+
+- Build mode: a row of pictures of the props at the bottom of the screen, by category. The D-pad left / right changes the prop in your hands, hold it to go faster. Each player has their own.
+- Build mode: Y + A (End + click) shows a whole category at once.
+- Build mode: props the area has not loaded, in grey, are in the row too. A loads them.
+- F4 > Props: every prop has its picture, drawn from its 3D model.
+
 ## 0.16.1-beta (2026-12-29)
 
 ### Changed
