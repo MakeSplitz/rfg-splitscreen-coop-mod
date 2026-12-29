@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.16.1-beta (2026-12-29)
+
+### Changed
+
+- Gunship: the guns aim up to 160 m from the middle of its circle, instead of 90.
+
+### Fixed
+
+- Satellite strike and Hacked satellite: the explosions show everywhere on the map. In places, Parker for one, the rounds hit but nothing was seen. The same for the small meteors and some smoke trails.
+- Mix: the EDF heavy soldier without his helmet no longer keeps its lamps lit at night.
+
 ## 0.16-beta (2026-12-29)
 
 ### Added
