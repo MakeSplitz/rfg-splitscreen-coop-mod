@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.17-beta (2026-12-30)
+
+### Added
+
+- The flamethrower: a new weapon to carry, with its own model, sound and flames. It burns people over 9 m and they stay on fire for 8 seconds.
+- The flamethrower tanks: its own backpack, in the armory under BACKPACKS. A hose joins them to the weapon, and it does not fire without them.
+- The Masons cry out in the voice of their character when they are hurt, and scream when they burn or are electrocuted.
+
+### Changed
+
+- The arc welder reaches the other Mason more easily: it takes the one the reticle is on.
+
 ## 0.16.3-beta (2026-12-29)
 
 ### Fixed

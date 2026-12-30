@@ -6,12 +6,12 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 | File | For |
 |---|---|
-| `RFG-Splitscreen-Coop-Installer-v0.16.3-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
-| `RFG-Splitscreen-Coop-v0.16.3-beta.zip` | Installing by hand |
+| `RFG-Splitscreen-Coop-Installer-v0.17-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.17-beta.zip` | Installing by hand |
 
 You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
-## New in v0.16.3-beta
+## New in v0.17-beta
 
 - **Mix**: make your own character. Head, hair, voice and body from different ones, what they wear, colours, body shape, plus **13 hairstyles and 3 outfits** made for the mod.
 - **Vehicle customisation**: paint by part, tinted windows, light colours, 38 stickers, wheels, objects, tuning in three levels, and photos of the vehicles you save.
@@ -19,6 +19,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - **Nitro**: one to three bottles.
 - **Machine gun and EDF rocket launcher** to carry by hand.
 - **Repair** makes the vehicle look new, dents and glass included.
+- New in 0.17: the **flamethrower**, with its tanks on your back and a hose between them. The Masons also cry out in the voice of their character.
 - New in 0.16.2: **pictures of every prop** in build mode, in a row you go through with the D-pad.
 - Fixed in 0.16.3: enemies ignored a Mix with the head of Samanya.
 - Fixed in 0.16.3: the body of a car turned plain grey for one image now and then.
@@ -87,7 +88,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ### Weapons menu
 
-- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, grenades, singularity bomb, hand-held machine gun and EDF rocket launcher, sledgehammer choice.
+- Armory anywhere for both players: campaign and faction weapons, multiplayer backpacks (Rhino, jetpack, heal, stealth...), riot shield, grenades, singularity bomb, hand-held machine gun and EDF rocket launcher, flamethrower, sledgehammer choice.
 - **Gravity gun** (banned until the host allows it): pull, throw and turn debris, vehicles and soldiers.
 - Host option: **ban weapons** for both players.
 
@@ -172,12 +173,12 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.16.3-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.17-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.16.3-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.17-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -228,7 +229,19 @@ I make this mod alone, so I have **never been able to test it with two people re
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
 <details>
-<summary><b>Full changelog of 0.16.3-beta</b></summary>
+<summary><b>Full changelog of 0.17-beta</b></summary>
+
+### Added
+
+- The flamethrower: a new weapon to carry, with its own model, sound and flames. It burns people over 9 m and they stay on fire for 8 seconds.
+- The flamethrower tanks: its own backpack, in the armory under BACKPACKS. A hose joins them to the weapon, and it does not fire without them.
+- The Masons cry out in the voice of their character when they are hurt, and scream when they burn or are electrocuted.
+
+### Changed
+
+- The arc welder reaches the other Mason more easily: it takes the one the reticle is on.
+
+**0.16.3-beta**
 
 ### Fixed
 
