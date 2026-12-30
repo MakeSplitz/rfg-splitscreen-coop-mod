@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.19.1-beta (2026-12-30)
+
+### Fixed
+
+- The rail driver keeps its view through walls for player 1. It was lost after the first menu, and the fix announced in 0.19 did not work: neither did its longer range, 120 m then fading until 160 m.
+- Every shot fired by Mason #2 through a scope leaves its trail: about half of them had none.
+- The small flame of the flamethrower goes out when the weapon is put away, instead of burning at your feet.
+
 ## 0.19-beta (2026-12-30)
 
 ### Added
