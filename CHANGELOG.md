@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.19-beta (2026-12-30)
+
+### Added
+
+- Dismemberment: a head, arm or leg shot off now flies away and stays on the ground. It bends at its joints, and moves when people walk on it, vehicles hit it or something explodes.
+- Bullet wounds: bullets leave a small raised wound on the body, which follows its movements.
+
+### Changed
+
+- Cut heads and limbs look cleaner: no more skin across the wound or long neck, and darker flesh.
+- The rail driver sees through walls farther: 120 m, then fading until 160 m, instead of 40 and 80 m.
+
+### Fixed
+
+- Mars Survivor: the flamethrower bought in the shop comes with its tanks, so it fires.
+- The rail driver no longer loses its view through walls after a while.
+
 ## 0.18-beta (2026-12-30)
 
 ### Added
