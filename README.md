@@ -6,12 +6,12 @@ Play the campaign world of Mars with a friend on the same PC: two Masons, two ca
 
 | File | For |
 |---|---|
-| `RFG-Splitscreen-Coop-Installer-v0.17-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
-| `RFG-Splitscreen-Coop-v0.17-beta.zip` | Installing by hand |
+| `RFG-Splitscreen-Coop-Installer-v0.18-beta.exe` | Everyone: finds the game, installs, updates and removes the mod |
+| `RFG-Splitscreen-Coop-v0.18-beta.zip` | Installing by hand |
 
 You do not need the "Source code" files that GitHub adds below them. This is a beta: back up your game folder and your saves.
 
-## New in v0.17-beta
+## New in v0.18-beta
 
 - **Mix**: make your own character. Head, hair, voice and body from different ones, what they wear, colours, body shape, plus **13 hairstyles and 3 outfits** made for the mod.
 - **Vehicle customisation**: paint by part, tinted windows, light colours, 38 stickers, wheels, objects, tuning in three levels, and photos of the vehicles you save.
@@ -19,6 +19,7 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 - **Nitro**: one to three bottles.
 - **Machine gun and EDF rocket launcher** to carry by hand.
 - **Repair** makes the vehicle look new, dents and glass included.
+- New in 0.18: **dismemberment**: heads and limbs shot off or torn off by explosions, with blood on the ground. People and cars are also more varied.
 - New in 0.17: the **flamethrower**, with its tanks on your back and a hose between them. The Masons also cry out in the voice of their character.
 - New in 0.16.2: **pictures of every prop** in build mode, in a row you go through with the D-pad.
 - Fixed in 0.16.3: enemies ignored a Mix with the head of Samanya.
@@ -173,12 +174,12 @@ You do not need the "Source code" files that GitHub adds below them. This is a b
 
 ## Installation
 
-**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.17-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
+**With the installer (easiest):** run `RFG-Splitscreen-Coop-Installer-v0.18-beta.exe`. It finds the game, checks its version, then installs, updates, repairs or removes the mod. It is not signed, so Windows may show a warning.
 
 **By hand:**
 
 1. Back up your game folder.
-1. Download `RFG-Splitscreen-Coop-v0.17-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
+1. Download `RFG-Splitscreen-Coop-v0.18-beta.zip` and copy the content of **"Files to copy into the game folder"** into the game folder (next to rfg.exe).
 1. Start the game with **Launcher.exe**.
 1. Load a save, press **Ⓐ** on controller 2 and pick a character.
 
@@ -229,7 +230,24 @@ I make this mod alone, so I have **never been able to test it with two people re
 - **Red Faction Guerrilla** by Volition and THQ Nordic.
 
 <details>
-<summary><b>Full changelog of 0.17-beta</b></summary>
+<summary><b>Full changelog of 0.18-beta</b></summary>
+
+### Added
+
+- Dismemberment: heads, arms and legs can be shot off, or torn off by explosions. Soldiers, civilians and the Masons, who come back whole.
+- Blood splashes on the ground, and follows a cut body that is thrown.
+
+### Changed
+
+- More varied people and cars: more character models are loaded at a time, and the two players no longer undo each other's choice when they are far apart.
+
+### Fixed
+
+- Vehicles and passers-by of the traffic no longer appear right next to the second player.
+- Full screen keeps the shape of your monitor when the second player joins.
+- The second player no longer gets up for a moment before coming back to life.
+
+**0.17-beta**
 
 ### Added
 

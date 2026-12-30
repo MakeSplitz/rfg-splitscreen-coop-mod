@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.18-beta (2026-12-30)
+
+### Added
+
+- Dismemberment: heads, arms and legs can be shot off, or torn off by explosions. Soldiers, civilians and the Masons, who come back whole.
+- Blood splashes on the ground, and follows a cut body that is thrown.
+
+### Changed
+
+- More varied people and cars: more character models are loaded at a time, and the two players no longer undo each other's choice when they are far apart.
+
+### Fixed
+
+- Vehicles and passers-by of the traffic no longer appear right next to the second player.
+- Full screen keeps the shape of your monitor when the second player joins.
+- The second player no longer gets up for a moment before coming back to life.
+
 ## 0.17-beta (2026-12-30)
 
 ### Added
